@@ -1,0 +1,15 @@
+{
+  "test_images": 30,
+  "accuracy": 0.8666666666666667,
+  "macro_f1": 0.8793752543752543,
+  "selected_stage": "fine_tuned",
+  "classes": [
+    "PET",
+    "HDPE",
+    "PVC",
+    "LDPE",
+    "PP",
+    "PS"
+  ],
+  "split_unit": "image-level source-provided split; physical sample IDs unavailable in public sources"
+}

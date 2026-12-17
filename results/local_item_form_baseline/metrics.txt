@@ -1,0 +1,7 @@
+ECOSORT AI - BASELINE MOBILENETV2
+
+Image-level accuracy: 0.1741
+Image-level macro-F1: 0.1023
+
+Sample-level accuracy: 0.1343
+Sample-level macro-F1: 0.0540

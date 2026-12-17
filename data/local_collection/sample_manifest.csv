@@ -1,0 +1,451 @@
+Sample ID,Item Type,Final Waste Category,Weight (g),ML Split,Batch Folder,Image 1,Image 2,Image 3,Label Provenance
+P001,Disposable Glass,Cup,4.5,test,EcoSort 0-100,EcoSort 0-100/P001/1.jpg,EcoSort 0-100/P001/2.jpg,EcoSort 0-100/P001/3.jpg,Auto-assigned
+P002,Snack Packaging,Wrapper / Flexible Packaging,2.1,test,EcoSort 0-100,EcoSort 0-100/P002/1.jpg,EcoSort 0-100/P002/2.jpg,EcoSort 0-100/P002/3.jpg,Auto-assigned
+P003,Chemical Bottle,Bottle,35.0,train,EcoSort 0-100,EcoSort 0-100/P003/1.jpg,EcoSort 0-100/P003/2.jpg,EcoSort 0-100/P003/3.jpg,Auto-assigned
+P004,Crushed Cup,Cup,5.2,test,EcoSort 0-100,EcoSort 0-100/P004/1.jpg,EcoSort 0-100/P004/2.jpg,EcoSort 0-100/P004/3.jpg,Auto-assigned
+P005,Plastic Lid,Cap / Lid,3.1,train,EcoSort 0-100,EcoSort 0-100/P005/1.jpg,EcoSort 0-100/P005/2.jpg,EcoSort 0-100/P005/3.jpg,Auto-assigned
+P006,Plastic Lid,Cap / Lid,3.0,train,EcoSort 0-100,EcoSort 0-100/P006/1.jpg,EcoSort 0-100/P006/2.jpg,EcoSort 0-100/P006/3.jpg,Auto-assigned
+P007,Crushed Base,Rigid Part / Fragment,4.8,validation,EcoSort 0-100,EcoSort 0-100/P007/1.jpg,EcoSort 0-100/P007/2.jpg,EcoSort 0-100/P007/3.jpg,Auto-assigned
+P008,Disposable Glass,Cup,6.5,train,EcoSort 0-100,EcoSort 0-100/P008/1.jpg,EcoSort 0-100/P008/2.jpg,EcoSort 0-100/P008/3.jpg,Auto-assigned
+P009,Crushed Lid,Cap / Lid,2.9,validation,EcoSort 0-100,EcoSort 0-100/P009/1.jpg,EcoSort 0-100/P009/2.jpg,EcoSort 0-100/P009/3.jpg,Auto-assigned
+P010,Beverage Bottle,Bottle,22.5,validation,EcoSort 0-100,EcoSort 0-100/P010/1.jpg,EcoSort 0-100/P010/2.jpg,EcoSort 0-100/P010/3.jpg,Auto-assigned
+P011,Disposable Cup,Cup,5.1,train,EcoSort 0-100,EcoSort 0-100/P011/1.jpg,EcoSort 0-100/P011/2.jpg,EcoSort 0-100/P011/3.jpg,Auto-assigned
+P012,Disposable Cup Base,Rigid Part / Fragment,4.9,test,EcoSort 0-100,EcoSort 0-100/P012/1.jpg,EcoSort 0-100/P012/2.jpg,EcoSort 0-100/P012/3.jpg,Auto-assigned
+P013,Rigid Fragment,Rigid Part / Fragment,15.2,train,EcoSort 0-100,EcoSort 0-100/P013/1.jpg,EcoSort 0-100/P013/2.jpg,EcoSort 0-100/P013/3.jpg,Auto-assigned
+P014,Threaded Fitting,Rigid Part / Fragment,12.5,validation,EcoSort 0-100,EcoSort 0-100/P014/1.jpg,EcoSort 0-100/P014/2.jpg,EcoSort 0-100/P014/3.jpg,Auto-assigned
+P015,1 L Coca-Cola bottle (no label),Bottle,45.3,test,EcoSort 0-100,EcoSort 0-100/P015/1.jpg,EcoSort 0-100/P015/2.jpg,EcoSort 0-100/P015/3.jpg,Auto-assigned
+P016,Beverage Bottle,Bottle,24.8,validation,EcoSort 0-100,EcoSort 0-100/P016/1.jpg,EcoSort 0-100/P016/2.jpg,EcoSort 0-100/P016/3.jpg,Auto-assigned
+P017,Shezan Bottle,Bottle,25.1,train,EcoSort 0-100,EcoSort 0-100/P017/1.jpg,EcoSort 0-100/P017/2.jpg,EcoSort 0-100/P017/3.jpg,Auto-assigned
+P018,Beverage Bottle,Bottle,27.5,train,EcoSort 0-100,EcoSort 0-100/P018/1.jpg,EcoSort 0-100/P018/2.jpg,EcoSort 0-100/P018/3.jpg,Auto-assigned
+P019,Pipe Clip Bracket,Rigid Part / Fragment,6.4,train,EcoSort 0-100,EcoSort 0-100/P019/1.jpg,EcoSort 0-100/P019/2.jpg,EcoSort 0-100/P019/3.jpg,Auto-assigned
+P020,Broken Shell/Visor,Rigid Part / Fragment,31.0,train,EcoSort 0-100,EcoSort 0-100/P020/1.jpg,EcoSort 0-100/P020/2.jpg,EcoSort 0-100/P020/3.jpg,Auto-assigned
+P021,Plastic Film/Bag,Bag / Film,5.2,train,EcoSort 0-100,EcoSort 0-100/P021/1.jpg,EcoSort 0-100/P021/2.jpg,EcoSort 0-100/P021/3.jpg,Auto-assigned
+P022,Beverage Bottle (Murree),Bottle,26.5,train,EcoSort 0-100,EcoSort 0-100/P022/1.jpg,EcoSort 0-100/P022/2.jpg,EcoSort 0-100/P022/3.jpg,Auto-assigned
+P023,Bottle Cap,Cap / Lid,2.1,validation,EcoSort 0-100,EcoSort 0-100/P023/1.jpg,EcoSort 0-100/P023/2.jpg,EcoSort 0-100/P023/3.jpg,Auto-assigned
+P024,Snack Wrapper (Patti Fri),Wrapper / Flexible Packaging,2.5,train,EcoSort 0-100,EcoSort 0-100/P024/1.jpg,EcoSort 0-100/P024/2.jpg,EcoSort 0-100/P024/3.jpg,Auto-assigned
+P025,Snack Wrapper (Slanty),Wrapper / Flexible Packaging,2.8,train,EcoSort 0-100,EcoSort 0-100/P025/1.jpg,EcoSort 0-100/P025/2.jpg,EcoSort 0-100/P025/3.jpg,Auto-assigned
+P026,Biscuit Wrapper (Triangle),Wrapper / Flexible Packaging,1.4,train,EcoSort 0-100,EcoSort 0-100/P026/1.jpg,EcoSort 0-100/P026/2.jpg,EcoSort 0-100/P026/3.jpg,Auto-assigned
+P027,Biscuit Wrapper (Triangle),Wrapper / Flexible Packaging,1.5,train,EcoSort 0-100,EcoSort 0-100/P027/1.jpg,EcoSort 0-100/P027/2.jpg,EcoSort 0-100/P027/3.jpg,Auto-assigned
+P028,Biscuit Wrapper (Mayfair),Wrapper / Flexible Packaging,1.8,train,EcoSort 0-100,EcoSort 0-100/P028/1.jpg,EcoSort 0-100/P028/2.jpg,EcoSort 0-100/P028/3.jpg,Auto-assigned
+P029,Snack Wrapper (Lay's),Wrapper / Flexible Packaging,3.2,train,EcoSort 0-100,EcoSort 0-100/P029/1.jpg,EcoSort 0-100/P029/2.jpg,EcoSort 0-100/P029/3.jpg,Auto-assigned
+P030,Candy Wrapper (Rings),Wrapper / Flexible Packaging,2.2,train,EcoSort 0-100,EcoSort 0-100/P030/1.jpg,EcoSort 0-100/P030/2.jpg,EcoSort 0-100/P030/3.jpg,Auto-assigned
+P031,Snack Wrapper (Oreo),Wrapper / Flexible Packaging,2.5,train,EcoSort 0-100,EcoSort 0-100/P031/1.jpg,EcoSort 0-100/P031/2.jpg,EcoSort 0-100/P031/3.jpg,Auto-assigned
+P032,Detergent Pouch (Surf Excel),Wrapper / Flexible Packaging,8.5,train,EcoSort 0-100,EcoSort 0-100/P032/1.jpg,EcoSort 0-100/P032/2.jpg,EcoSort 0-100/P032/3.jpg,Auto-assigned
+P033,Disposable Cup,Cup,4.2,train,EcoSort 0-100,EcoSort 0-100/P033/1.jpg,EcoSort 0-100/P033/2.jpg,EcoSort 0-100/P033/3.jpg,Auto-assigned
+P034,Crushed Cup Base,Rigid Part / Fragment,3.5,test,EcoSort 0-100,EcoSort 0-100/P034/1.jpg,EcoSort 0-100/P034/2.jpg,EcoSort 0-100/P034/3.jpg,Auto-assigned
+P035,Crushed Cup Base,Rigid Part / Fragment,3.6,train,EcoSort 0-100,EcoSort 0-100/P035/1.jpg,EcoSort 0-100/P035/2.jpg,EcoSort 0-100/P035/3.jpg,Auto-assigned
+P036,McCafe Cup,Cup,8.1,train,EcoSort 0-100,EcoSort 0-100/P036/1.jpg,EcoSort 0-100/P036/2.jpg,EcoSort 0-100/P036/3.jpg,Auto-assigned
+P037,Snack Wrapper (Nature Valley),Wrapper / Flexible Packaging,2.0,validation,EcoSort 0-100,EcoSort 0-100/P037/1.jpg,EcoSort 0-100/P037/2.jpg,EcoSort 0-100/P037/3.jpg,Auto-assigned
+P038,Snack Wrapper (Peri Peri),Wrapper / Flexible Packaging,3.0,train,EcoSort 0-100,EcoSort 0-100/P038/1.jpg,EcoSort 0-100/P038/2.jpg,EcoSort 0-100/P038/3.jpg,Auto-assigned
+P039,Biscuit Wrapper (Cafe),Wrapper / Flexible Packaging,2.2,validation,EcoSort 0-100,EcoSort 0-100/P039/1.jpg,EcoSort 0-100/P039/2.jpg,EcoSort 0-100/P039/3.jpg,Auto-assigned
+P040,Cake Wrapper (Flo),Wrapper / Flexible Packaging,1.8,train,EcoSort 0-100,EcoSort 0-100/P040/1.jpg,EcoSort 0-100/P040/2.jpg,EcoSort 0-100/P040/3.jpg,Auto-assigned
+P041,Chemical Bottle (Phenyle),Bottle,38.5,validation,EcoSort 0-100,EcoSort 0-100/P041/1.jpg,EcoSort 0-100/P041/2.jpg,EcoSort 0-100/P041/3.jpg,Auto-assigned
+P042,Bottle Cap,Cap / Lid,2.2,train,EcoSort 0-100,EcoSort 0-100/P042/1.jpg,EcoSort 0-100/P042/2.jpg,EcoSort 0-100/P042/3.jpg,Auto-assigned
+P043,Biscuit Wrapper (Mayfair),Wrapper / Flexible Packaging,1.6,test,EcoSort 0-100,EcoSort 0-100/P043/1.jpg,EcoSort 0-100/P043/2.jpg,EcoSort 0-100/P043/3.jpg,Auto-assigned
+P044,Bottle Cap,Cap / Lid,2.1,train,EcoSort 0-100,EcoSort 0-100/P044/1.jpg,EcoSort 0-100/P044/2.jpg,EcoSort 0-100/P044/3.jpg,Auto-assigned
+P045,Bottle Cap (Pepsi),Cap / Lid,2.3,train,EcoSort 0-100,EcoSort 0-100/P045/1.jpg,EcoSort 0-100/P045/2.jpg,EcoSort 0-100/P045/3.jpg,Auto-assigned
+P046,Clear Plastic Lid,Cap / Lid,3.4,train,EcoSort 0-100,EcoSort 0-100/P046/1.jpg,EcoSort 0-100/P046/2.jpg,EcoSort 0-100/P046/3.jpg,Auto-assigned
+P047,Rigid Jar,Container / Tray,22.0,train,EcoSort 0-100,EcoSort 0-100/P047/1.jpg,EcoSort 0-100/P047/2.jpg,EcoSort 0-100/P047/3.jpg,Auto-assigned
+P048,Small Clear Cover,Rigid Part / Fragment,2.5,train,EcoSort 0-100,EcoSort 0-100/P048/1.jpg,EcoSort 0-100/P048/2.jpg,EcoSort 0-100/P048/3.jpg,Auto-assigned
+P049,Crushed Snack Wrapper,Wrapper / Flexible Packaging,2.8,test,EcoSort 0-100,EcoSort 0-100/P049/1.jpg,EcoSort 0-100/P049/2.jpg,EcoSort 0-100/P049/3.jpg,Auto-assigned
+P050,Crushed Snack Wrapper,Wrapper / Flexible Packaging,2.6,train,EcoSort 0-100,EcoSort 0-100/P050/1.jpg,EcoSort 0-100/P050/2.jpg,EcoSort 0-100/P050/3.jpg,Auto-assigned
+P051,Snack Wrapper (Cheetos),Wrapper / Flexible Packaging,2.5,validation,EcoSort 0-100,EcoSort 0-100/P051/1.jpg,EcoSort 0-100/P051/2.jpg,EcoSort 0-100/P051/3.jpg,Auto-assigned
+P052,Snack Wrapper (Cheetos),Wrapper / Flexible Packaging,2.5,train,EcoSort 0-100,EcoSort 0-100/P052/1.jpg,EcoSort 0-100/P052/2.jpg,EcoSort 0-100/P052/3.jpg,Auto-assigned
+P053,Biscuit Wrapper (Chocolatto),Wrapper / Flexible Packaging,1.5,train,EcoSort 0-100,EcoSort 0-100/P053/1.jpg,EcoSort 0-100/P053/2.jpg,EcoSort 0-100/P053/3.jpg,Auto-assigned
+P054,Plastic Film Bag,Bag / Film,4.0,test,EcoSort 0-100,EcoSort 0-100/P054/1.jpg,EcoSort 0-100/P054/2.jpg,EcoSort 0-100/P054/3.jpg,Auto-assigned
+P055,Crushed Rigid Base,Rigid Part / Fragment,5.0,train,EcoSort 0-100,EcoSort 0-100/P055/1.jpg,EcoSort 0-100/P055/2.jpg,EcoSort 0-100/P055/3.jpg,Auto-assigned
+P056,Wafer Wrapper (Crust),Wrapper / Flexible Packaging,1.8,validation,EcoSort 0-100,EcoSort 0-100/P056/1.jpg,EcoSort 0-100/P056/2.jpg,EcoSort 0-100/P056/3.jpg,Auto-assigned
+P057,Candy Wrapper (Reese's),Wrapper / Flexible Packaging,1.2,train,EcoSort 0-100,EcoSort 0-100/P057/1.jpg,EcoSort 0-100/P057/2.jpg,EcoSort 0-100/P057/3.jpg,Auto-assigned
+P058,Plastic Spoon,Straw / Utensil,3.0,train,EcoSort 0-100,EcoSort 0-100/P058/1.jpg,EcoSort 0-100/P058/2.jpg,EcoSort 0-100/P058/3.jpg,Auto-assigned
+P059,Clear Plastic Lid,Cap / Lid,3.2,train,EcoSort 0-100,EcoSort 0-100/P059/1.jpg,EcoSort 0-100/P059/2.jpg,EcoSort 0-100/P059/3.jpg,Auto-assigned
+P060,Biscuit Wrapper (Cafe),Wrapper / Flexible Packaging,2.0,train,EcoSort 0-100,EcoSort 0-100/P060/1.jpg,EcoSort 0-100/P060/2.jpg,EcoSort 0-100/P060/3.jpg,Auto-assigned
+P061,Plastic Film Bag,Bag / Film,3.5,validation,EcoSort 0-100,EcoSort 0-100/P061/1.jpg,EcoSort 0-100/P061/2.jpg,EcoSort 0-100/P061/3.jpg,Auto-assigned
+P062,Snack Wrapper (Lay's Wavy),Wrapper / Flexible Packaging,2.8,train,EcoSort 0-100,EcoSort 0-100/P062/1.jpg,EcoSort 0-100/P062/2.jpg,EcoSort 0-100/P062/3.jpg,Auto-assigned
+P063,Snack Wrapper (Lay's Masala),Wrapper / Flexible Packaging,2.8,train,EcoSort 0-100,EcoSort 0-100/P063/1.jpg,EcoSort 0-100/P063/2.jpg,EcoSort 0-100/P063/3.jpg,Auto-assigned
+P064,Rigid Food Container,Container / Tray,15.0,validation,EcoSort 0-100,EcoSort 0-100/P064/1.jpg,EcoSort 0-100/P064/2.jpg,EcoSort 0-100/P064/3.jpg,Auto-assigned
+P065,Plastic Film Bag,Bag / Film,4.5,train,EcoSort 0-100,EcoSort 0-100/P065/1.jpg,EcoSort 0-100/P065/2.jpg,EcoSort 0-100/P065/3.jpg,Auto-assigned
+P066,Detergent Pouch (Express Power),Wrapper / Flexible Packaging,9.0,train,EcoSort 0-100,EcoSort 0-100/P066/1.jpg,EcoSort 0-100/P066/2.jpg,EcoSort 0-100/P066/3.jpg,Auto-assigned
+P067,Small Clear Packet,Wrapper / Flexible Packaging,1.0,train,EcoSort 0-100,EcoSort 0-100/P067/1.jpg,EcoSort 0-100/P067/2.jpg,EcoSort 0-100/P067/3.jpg,Auto-assigned
+P068,Snack Wrapper (Lay's Yogurt & Herb),Wrapper / Flexible Packaging,2.8,train,EcoSort 0-100,EcoSort 0-100/P068/1.jpg,EcoSort 0-100/P068/2.jpg,EcoSort 0-100/P068/3.jpg,Auto-assigned
+P069,Biscuit Wrapper (Si Hai),Wrapper / Flexible Packaging,1.5,train,EcoSort 0-100,EcoSort 0-100/P069/1.jpg,EcoSort 0-100/P069/2.jpg,EcoSort 0-100/P069/3.jpg,Auto-assigned
+P070,Pasta Wrapper (National),Wrapper / Flexible Packaging,3.5,train,EcoSort 0-100,EcoSort 0-100/P070/1.jpg,EcoSort 0-100/P070/2.jpg,EcoSort 0-100/P070/3.jpg,Auto-assigned
+P071,Snack Wrapper (Peanut),Wrapper / Flexible Packaging,2.5,validation,EcoSort 0-100,EcoSort 0-100/P071/1.jpg,EcoSort 0-100/P071/2.jpg,EcoSort 0-100/P071/3.jpg,Auto-assigned
+P072,Plastic Film Bag,Bag / Film,4.5,train,EcoSort 0-100,EcoSort 0-100/P072/1.jpg,EcoSort 0-100/P072/2.jpg,EcoSort 0-100/P072/3.jpg,Auto-assigned
+P073,Detergent Pouch (Sufi Super),Wrapper / Flexible Packaging,8.5,train,EcoSort 0-100,EcoSort 0-100/P073/1.jpg,EcoSort 0-100/P073/2.jpg,EcoSort 0-100/P073/3.jpg,Auto-assigned
+P074,Snack Wrapper (Slanty),Wrapper / Flexible Packaging,2.8,train,EcoSort 0-100,EcoSort 0-100/P074/1.jpg,EcoSort 0-100/P074/2.jpg,EcoSort 0-100/P074/3.jpg,Auto-assigned
+P075,Plastic Comb,Rigid Part / Fragment,12.0,train,EcoSort 0-100,EcoSort 0-100/P075/1.jpg,EcoSort 0-100/P075/2.jpg,EcoSort 0-100/P075/3.jpg,Auto-assigned
+P076,Beverage Bottle (Pepsi),Bottle,22.0,validation,EcoSort 0-100,EcoSort 0-100/P076/1.jpg,EcoSort 0-100/P076/2.jpg,EcoSort 0-100/P076/3.jpg,Auto-assigned
+P077,Bottle Cap (Pepsi),Cap / Lid,2.3,train,EcoSort 0-100,EcoSort 0-100/P077/1.jpg,EcoSort 0-100/P077/2.jpg,EcoSort 0-100/P077/3.jpg,Auto-assigned
+P078,Coffee Cup Lid,Cap / Lid,3.8,test,EcoSort 0-100,EcoSort 0-100/P078/1.jpg,EcoSort 0-100/P078/2.jpg,EcoSort 0-100/P078/3.jpg,Auto-assigned
+P079,Printed Shopping Bag,Bag / Film,6.5,validation,EcoSort 0-100,EcoSort 0-100/P079/1.jpg,EcoSort 0-100/P079/2.jpg,EcoSort 0-100/P079/3.jpg,Auto-assigned
+P080,Plastic Film Bag,Bag / Film,4.0,validation,EcoSort 0-100,EcoSort 0-100/P080/1.jpg,EcoSort 0-100/P080/2.jpg,EcoSort 0-100/P080/3.jpg,Auto-assigned
+P081,Egg Carton (Plastic),Container / Tray,28.5,train,EcoSort 0-100,EcoSort 0-100/P081/1.jpg,EcoSort 0-100/P081/2.jpg,EcoSort 0-100/P081/3.jpg,Auto-assigned
+P082,Plastic Bag (Shopping),Bag / Film,6.0,test,EcoSort 0-100,EcoSort 0-100/P082/1.jpg,EcoSort 0-100/P082/2.jpg,EcoSort 0-100/P082/3.jpg,Auto-assigned
+P083,Crushed Clear Cup,Cup,4.5,train,EcoSort 0-100,EcoSort 0-100/P083/1.jpg,EcoSort 0-100/P083/2.jpg,EcoSort 0-100/P083/3.jpg,Auto-assigned
+P084,Beverage Bottle,Bottle,21.0,train,EcoSort 0-100,EcoSort 0-100/P084/1.jpg,EcoSort 0-100/P084/2.jpg,EcoSort 0-100/P084/3.jpg,Auto-assigned
+P085,Bottle Cap (Coca-Cola),Cap / Lid,2.2,train,EcoSort 0-100,EcoSort 0-100/P085/1.jpg,EcoSort 0-100/P085/2.jpg,EcoSort 0-100/P085/3.jpg,Auto-assigned
+P086,Oil/Chemical Bottle,Bottle,35.0,train,EcoSort 0-100,EcoSort 0-100/P086/1.jpg,EcoSort 0-100/P086/2.jpg,EcoSort 0-100/P086/3.jpg,Auto-assigned
+P087,Oil/Chemical Bottle,Bottle,32.0,train,EcoSort 0-100,EcoSort 0-100/P087/1.jpg,EcoSort 0-100/P087/2.jpg,EcoSort 0-100/P087/3.jpg,Auto-assigned
+P088,Plastic Film Bag,Bag / Film,3.8,test,EcoSort 0-100,EcoSort 0-100/P088/1.jpg,EcoSort 0-100/P088/2.jpg,EcoSort 0-100/P088/3.jpg,Auto-assigned
+P089,Plastic Film Bag,Bag / Film,4.1,train,EcoSort 0-100,EcoSort 0-100/P089/1.jpg,EcoSort 0-100/P089/2.jpg,EcoSort 0-100/P089/3.jpg,Auto-assigned
+P090,Biscuit Wrapper (Sooper),Wrapper / Flexible Packaging,1.8,validation,EcoSort 0-100,EcoSort 0-100/P090/1.jpg,EcoSort 0-100/P090/2.jpg,EcoSort 0-100/P090/3.jpg,Auto-assigned
+P091,Powder/Detergent Pouch,Wrapper / Flexible Packaging,8.0,train,EcoSort 0-100,EcoSort 0-100/P091/1.jpg,EcoSort 0-100/P091/2.jpg,EcoSort 0-100/P091/3.jpg,Auto-assigned
+P092,Rigid Plastic Fragment,Rigid Part / Fragment,5.0,train,EcoSort 0-100,EcoSort 0-100/P092/1.jpg,EcoSort 0-100/P092/2.jpg,EcoSort 0-100/P092/3.jpg,Auto-assigned
+P093,Plastic Film Bag,Bag / Film,4.0,train,EcoSort 0-100,EcoSort 0-100/P093/1.jpg,EcoSort 0-100/P093/2.jpg,EcoSort 0-100/P093/3.jpg,Auto-assigned
+P094,Ice Cream Wrapper,Wrapper / Flexible Packaging,2.0,train,EcoSort 0-100,EcoSort 0-100/P094/1.jpg,EcoSort 0-100/P094/2.jpg,EcoSort 0-100/P094/3.jpg,Auto-assigned
+P095,Oil Pouch (Young's Orla),Wrapper / Flexible Packaging,12.0,train,EcoSort 0-100,EcoSort 0-100/P095/1.jpg,EcoSort 0-100/P095/2.jpg,EcoSort 0-100/P095/3.jpg,Auto-assigned
+P096,Plastic Film Bag,Bag / Film,3.5,train,EcoSort 0-100,EcoSort 0-100/P096/1.jpg,EcoSort 0-100/P096/2.jpg,EcoSort 0-100/P096/3.jpg,Auto-assigned
+P097,Plastic Cup Lid,Cap / Lid,2.5,train,EcoSort 0-100,EcoSort 0-100/P097/1.jpg,EcoSort 0-100/P097/2.jpg,EcoSort 0-100/P097/3.jpg,Auto-assigned
+P098,Plastic Film Bag,Bag / Film,4.0,train,EcoSort 0-100,EcoSort 0-100/P098/1.jpg,EcoSort 0-100/P098/2.jpg,EcoSort 0-100/P098/3.jpg,Auto-assigned
+P099,Rigid Takeaway Container,Container / Tray,15.0,test,EcoSort 0-100,EcoSort 0-100/P099/1.jpg,EcoSort 0-100/P099/2.jpg,EcoSort 0-100/P099/3.jpg,Auto-assigned
+P100,Bottle Cap (Sprite),Cap / Lid,2.2,train,EcoSort 0-100,EcoSort 0-100/P100/1.jpg,EcoSort 0-100/P100/2.jpg,EcoSort 0-100/P100/3.jpg,Auto-assigned
+P101,Biscuit Wrapper (Butter Cookies),Wrapper / Flexible Packaging,2.5,train,EcoSort 101-200,EcoSort 101-200/P101/1.jpg,EcoSort 101-200/P101/2.jpg,EcoSort 101-200/P101/3.jpg,Auto-assigned
+P102,Biscuit Wrapper (Tiger),Wrapper / Flexible Packaging,1.5,train,EcoSort 101-200,EcoSort 101-200/P102/1.jpg,EcoSort 101-200/P102/2.jpg,EcoSort 101-200/P102/3.jpg,Auto-assigned
+P103,Blister Pack (Empty),Container / Tray,1.2,validation,EcoSort 101-200,EcoSort 101-200/P103/1.jpg,EcoSort 101-200/P103/2.jpg,EcoSort 101-200/P103/3.jpg,Auto-assigned
+P104,Biscuit Wrapper (Chocolate Chip),Wrapper / Flexible Packaging,2.0,test,EcoSort 101-200,EcoSort 101-200/P104/1.jpg,EcoSort 101-200/P104/2.jpg,EcoSort 101-200/P104/3.jpg,Auto-assigned
+P105,Biscuit Wrapper (Inovative Jumbo),Wrapper / Flexible Packaging,1.8,validation,EcoSort 101-200,EcoSort 101-200/P105/1.jpg,EcoSort 101-200/P105/2.jpg,EcoSort 101-200/P105/3.jpg,Auto-assigned
+P106,Plastic Film Bag,Bag / Film,3.5,train,EcoSort 101-200,EcoSort 101-200/P106/1.jpg,EcoSort 101-200/P106/2.jpg,EcoSort 101-200/P106/3.jpg,Auto-assigned
+P107,Biscuit Wrapper (Gluco),Wrapper / Flexible Packaging,1.8,train,EcoSort 101-200,EcoSort 101-200/P107/1.jpg,EcoSort 101-200/P107/2.jpg,EcoSort 101-200/P107/3.jpg,Auto-assigned
+P108,Snack Wrapper (Lay's Quick Munch),Wrapper / Flexible Packaging,2.2,test,EcoSort 101-200,EcoSort 101-200/P108/1.jpg,EcoSort 101-200/P108/2.jpg,EcoSort 101-200/P108/3.jpg,Auto-assigned
+P109,Noodle Wrapper (Knorr),Wrapper / Flexible Packaging,3.0,train,EcoSort 101-200,EcoSort 101-200/P109/1.jpg,EcoSort 101-200/P109/2.jpg,EcoSort 101-200/P109/3.jpg,Auto-assigned
+P110,Plastic Film Bag,Bag / Film,4.5,test,EcoSort 101-200,EcoSort 101-200/P110/1.jpg,EcoSort 101-200/P110/2.jpg,EcoSort 101-200/P110/3.jpg,Auto-assigned
+P111,Clear Plastic Cup,Cup,5.0,validation,EcoSort 101-200,EcoSort 101-200/P111/1.jpg,EcoSort 101-200/P111/2.jpg,EcoSort 101-200/P111/3.jpg,Auto-assigned
+P112,Rigid Plastic Lid/Base,Cap / Lid,3.5,validation,EcoSort 101-200,EcoSort 101-200/P112/1.jpg,EcoSort 101-200/P112/2.jpg,EcoSort 101-200/P112/3.jpg,Manually verified
+P113,Clear Plastic Wrapper/Bag,Wrapper / Flexible Packaging,2.5,train,EcoSort 101-200,EcoSort 101-200/P113/1.jpg,EcoSort 101-200/P113/2.jpg,EcoSort 101-200/P113/3.jpg,Auto-assigned
+P114,Biscuit Wrapper,Wrapper / Flexible Packaging,4.5,train,EcoSort 101-200,EcoSort 101-200/P114/1.jpg,EcoSort 101-200/P114/2.jpg,EcoSort 101-200/P114/3.jpg,Manually verified
+P115,Plastic Shopping Bag,Bag / Film,5.5,test,EcoSort 101-200,EcoSort 101-200/P115/1.jpg,EcoSort 101-200/P115/2.jpg,EcoSort 101-200/P115/3.jpg,Auto-assigned
+P116,Small Multilayer Wrapper,Wrapper / Flexible Packaging,0.8,train,EcoSort 101-200,EcoSort 101-200/P116/1.jpg,EcoSort 101-200/P116/2.jpg,EcoSort 101-200/P116/3.jpg,Auto-assigned
+P117,Bottle Cap,Cap / Lid,2.8,test,EcoSort 101-200,EcoSort 101-200/P117/1.jpg,EcoSort 101-200/P117/2.jpg,EcoSort 101-200/P117/3.jpg,Manually verified
+P118,Beverage Bottle (Fanta),Bottle,23.0,test,EcoSort 101-200,EcoSort 101-200/P118/1.jpg,EcoSort 101-200/P118/2.jpg,EcoSort 101-200/P118/3.jpg,Auto-assigned
+P119,Bottle Cap (Fanta),Cap / Lid,2.2,train,EcoSort 101-200,EcoSort 101-200/P119/1.jpg,EcoSort 101-200/P119/2.jpg,EcoSort 101-200/P119/3.jpg,Auto-assigned
+P120,Snack Wrapper (Slanty),Wrapper / Flexible Packaging,2.8,validation,EcoSort 101-200,EcoSort 101-200/P120/1.jpg,EcoSort 101-200/P120/2.jpg,EcoSort 101-200/P120/3.jpg,Auto-assigned
+P121,Beverage Bottle,Bottle,22.0,train,EcoSort 101-200,EcoSort 101-200/P121/1.jpg,EcoSort 101-200/P121/2.jpg,EcoSort 101-200/P121/3.jpg,Auto-assigned
+P122,Bottle Cap,Cap / Lid,2.1,test,EcoSort 101-200,EcoSort 101-200/P122/1.jpg,EcoSort 101-200/P122/2.jpg,EcoSort 101-200/P122/3.jpg,Auto-assigned
+P123,Plastic Film Bag,Bag / Film,4.5,train,EcoSort 101-200,EcoSort 101-200/P123/1.jpg,EcoSort 101-200/P123/2.jpg,EcoSort 101-200/P123/3.jpg,Auto-assigned
+P124,Plastic Film Bag,Bag / Film,3.8,test,EcoSort 101-200,EcoSort 101-200/P124/1.jpg,EcoSort 101-200/P124/2.jpg,EcoSort 101-200/P124/3.jpg,Auto-assigned
+P125,Watch Strap / Band,Rigid Part / Fragment,15.0,train,EcoSort 101-200,EcoSort 101-200/P125/1.jpg,EcoSort 101-200/P125/2.jpg,EcoSort 101-200/P125/3.jpg,Auto-assigned
+P126,Cake Wrapper (Lutto),Wrapper / Flexible Packaging,2.0,test,EcoSort 101-200,EcoSort 101-200/P126/1.jpg,EcoSort 101-200/P126/2.jpg,EcoSort 101-200/P126/3.jpg,Auto-assigned
+P127,Plastic Film Bag,Bag / Film,3.5,train,EcoSort 101-200,EcoSort 101-200/P127/1.jpg,EcoSort 101-200/P127/2.jpg,EcoSort 101-200/P127/3.jpg,Auto-assigned
+P128,Rigid Plastic Fragment,Rigid Part / Fragment,4.2,test,EcoSort 101-200,EcoSort 101-200/P128/1.jpg,EcoSort 101-200/P128/2.jpg,EcoSort 101-200/P128/3.jpg,Auto-assigned
+P129,Snack Wrapper (Lay's Wavy),Wrapper / Flexible Packaging,3.0,train,EcoSort 101-200,EcoSort 101-200/P129/1.jpg,EcoSort 101-200/P129/2.jpg,EcoSort 101-200/P129/3.jpg,Auto-assigned
+P130,Blister Pack (Empty),Container / Tray,2.5,train,EcoSort 101-200,EcoSort 101-200/P130/1.jpg,EcoSort 101-200/P130/2.jpg,EcoSort 101-200/P130/3.jpg,Auto-assigned
+P131,McCafe Cup,Cup,8.1,train,EcoSort 101-200,EcoSort 101-200/P131/1.jpg,EcoSort 101-200/P131/2.jpg,EcoSort 101-200/P131/3.jpg,Auto-assigned
+P132,Dome Cup Lid,Cap / Lid,3.5,train,EcoSort 101-200,EcoSort 101-200/P132/1.jpg,EcoSort 101-200/P132/2.jpg,EcoSort 101-200/P132/3.jpg,Auto-assigned
+P133,Disposable Cup,Cup,5.5,train,EcoSort 101-200,EcoSort 101-200/P133/1.jpg,EcoSort 101-200/P133/2.jpg,EcoSort 101-200/P133/3.jpg,Auto-assigned
+P134,Flat Cup Lid,Cap / Lid,2.5,train,EcoSort 101-200,EcoSort 101-200/P134/1.jpg,EcoSort 101-200/P134/2.jpg,EcoSort 101-200/P134/3.jpg,Auto-assigned
+P135,Cake Wrapper (Hilal),Wrapper / Flexible Packaging,1.5,train,EcoSort 101-200,EcoSort 101-200/P135/1.jpg,EcoSort 101-200/P135/2.jpg,EcoSort 101-200/P135/3.jpg,Auto-assigned
+P136,Biscuit Wrapper (Cookania),Wrapper / Flexible Packaging,2.2,train,EcoSort 101-200,EcoSort 101-200/P136/1.jpg,EcoSort 101-200/P136/2.jpg,EcoSort 101-200/P136/3.jpg,Auto-assigned
+P137,Rigid Lid (Nice Pack),Cap / Lid,3.0,validation,EcoSort 101-200,EcoSort 101-200/P137/1.jpg,EcoSort 101-200/P137/2.jpg,EcoSort 101-200/P137/3.jpg,Auto-assigned
+P138,Knotted Plastic Film,Bag / Film,4.5,train,EcoSort 101-200,EcoSort 101-200/P138/1.jpg,EcoSort 101-200/P138/2.jpg,EcoSort 101-200/P138/3.jpg,Auto-assigned
+P139,Plastic Ampoule/Vial,Bottle,1.0,train,EcoSort 101-200,EcoSort 101-200/P139/1.jpg,EcoSort 101-200/P139/2.jpg,EcoSort 101-200/P139/3.jpg,Auto-assigned
+P140,Small Portion Cup,Cup,2.0,test,EcoSort 101-200,EcoSort 101-200/P140/1.jpg,EcoSort 101-200/P140/2.jpg,EcoSort 101-200/P140/3.jpg,Auto-assigned
+P141,Rigid Plastic Lid,Cap / Lid,3.5,train,EcoSort 101-200,EcoSort 101-200/P141/1.jpg,EcoSort 101-200/P141/2.jpg,EcoSort 101-200/P141/3.jpg,Auto-assigned
+P142,Plastic Film Bag,Bag / Film,4.0,train,EcoSort 101-200,EcoSort 101-200/P142/1.jpg,EcoSort 101-200/P142/2.jpg,EcoSort 101-200/P142/3.jpg,Auto-assigned
+P143,Plastic Film Bag,Bag / Film,4.2,train,EcoSort 101-200,EcoSort 101-200/P143/1.jpg,EcoSort 101-200/P143/2.jpg,EcoSort 101-200/P143/3.jpg,Auto-assigned
+P144,Biscuit Wrapper (Cocomo),Wrapper / Flexible Packaging,1.5,train,EcoSort 101-200,EcoSort 101-200/P144/1.jpg,EcoSort 101-200/P144/2.jpg,EcoSort 101-200/P144/3.jpg,Auto-assigned
+P145,Crushed Clear Cup,Cup,5.0,train,EcoSort 101-200,EcoSort 101-200/P145/1.jpg,EcoSort 101-200/P145/2.jpg,EcoSort 101-200/P145/3.jpg,Auto-assigned
+P146,Crushed Clear Cup,Cup,5.2,train,EcoSort 101-200,EcoSort 101-200/P146/1.jpg,EcoSort 101-200/P146/2.jpg,EcoSort 101-200/P146/3.jpg,Auto-assigned
+P147,Dome Cup Lid,Cap / Lid,3.0,train,EcoSort 101-200,EcoSort 101-200/P147/1.jpg,EcoSort 101-200/P147/2.jpg,EcoSort 101-200/P147/3.jpg,Auto-assigned
+P148,Candy Wrapper (Yums),Wrapper / Flexible Packaging,1.2,validation,EcoSort 101-200,EcoSort 101-200/P148/1.jpg,EcoSort 101-200/P148/2.jpg,EcoSort 101-200/P148/3.jpg,Auto-assigned
+P149,Plastic Straw / Tube,Straw / Utensil,1.5,train,EcoSort 101-200,EcoSort 101-200/P149/1.jpg,EcoSort 101-200/P149/2.jpg,EcoSort 101-200/P149/3.jpg,Auto-assigned
+P150,Choc Wrapper (Cadbury),Wrapper / Flexible Packaging,2.0,test,EcoSort 101-200,EcoSort 101-200/P150/1.jpg,EcoSort 101-200/P150/2.jpg,EcoSort 101-200/P150/3.jpg,Auto-assigned
+P151,Chemical Bottle (Aquafresh Phenyl),Bottle,45.0,train,EcoSort 101-200,EcoSort 101-200/P151/1.jpg,EcoSort 101-200/P151/2.jpg,EcoSort 101-200/P151/3.jpg,Auto-assigned
+P152,Chemical Bottle (Top/Handle),Rigid Part / Fragment,45.0,test,EcoSort 101-200,EcoSort 101-200/P152/1.jpg,EcoSort 101-200/P152/2.jpg,EcoSort 101-200/P152/3.jpg,Auto-assigned
+P153,Broken Cup Base,Rigid Part / Fragment,4.0,train,EcoSort 101-200,EcoSort 101-200/P153/1.jpg,EcoSort 101-200/P153/2.jpg,EcoSort 101-200/P153/3.jpg,Auto-assigned
+P154,Clear Plastic Fragment (Juice Land),Rigid Part / Fragment,2.5,train,EcoSort 101-200,EcoSort 101-200/P154/1.jpg,EcoSort 101-200/P154/2.jpg,EcoSort 101-200/P154/3.jpg,Auto-assigned
+P155,Candy Wrapper,Wrapper / Flexible Packaging,1.5,test,EcoSort 101-200,EcoSort 101-200/P155/1.jpg,EcoSort 101-200/P155/2.jpg,EcoSort 101-200/P155/3.jpg,Auto-assigned
+P156,Biscuit Wrapper (Cocomo),Wrapper / Flexible Packaging,1.5,train,EcoSort 101-200,EcoSort 101-200/P156/1.jpg,EcoSort 101-200/P156/2.jpg,EcoSort 101-200/P156/3.jpg,Auto-assigned
+P157,Snack Wrapper (Crunch Nimko),Wrapper / Flexible Packaging,2.0,train,EcoSort 101-200,EcoSort 101-200/P157/1.jpg,EcoSort 101-200/P157/2.jpg,EcoSort 101-200/P157/3.jpg,Auto-assigned
+P158,Biscuit Wrapper (Bisconni),Wrapper / Flexible Packaging,2.0,train,EcoSort 101-200,EcoSort 101-200/P158/1.jpg,EcoSort 101-200/P158/2.jpg,EcoSort 101-200/P158/3.jpg,Auto-assigned
+P159,Wafer Wrapper (Love Letters),Wrapper / Flexible Packaging,1.8,train,EcoSort 101-200,EcoSort 101-200/P159/1.jpg,EcoSort 101-200/P159/2.jpg,EcoSort 101-200/P159/3.jpg,Auto-assigned
+P160,Wafer Wrapper (Love Letters),Wrapper / Flexible Packaging,1.8,validation,EcoSort 101-200,EcoSort 101-200/P160/1.jpg,EcoSort 101-200/P160/2.jpg,EcoSort 101-200/P160/3.jpg,Auto-assigned
+P161,Cake Wrapper (Flo),Wrapper / Flexible Packaging,1.5,train,EcoSort 101-200,EcoSort 101-200/P161/1.jpg,EcoSort 101-200/P161/2.jpg,EcoSort 101-200/P161/3.jpg,Auto-assigned
+P162,Small Portion Cup,Cup,3.0,train,EcoSort 101-200,EcoSort 101-200/P162/1.jpg,EcoSort 101-200/P162/2.jpg,EcoSort 101-200/P162/3.jpg,Auto-assigned
+P163,Snack Wrapper (Nimco),Wrapper / Flexible Packaging,2.0,train,EcoSort 101-200,EcoSort 101-200/P163/1.jpg,EcoSort 101-200/P163/2.jpg,EcoSort 101-200/P163/3.jpg,Auto-assigned
+P164,Cake Wrapper (Flo),Wrapper / Flexible Packaging,1.5,validation,EcoSort 101-200,EcoSort 101-200/P164/1.jpg,EcoSort 101-200/P164/2.jpg,EcoSort 101-200/P164/3.jpg,Auto-assigned
+P165,Biscuit Wrapper (Gluco),Wrapper / Flexible Packaging,1.8,train,EcoSort 101-200,EcoSort 101-200/P165/1.jpg,EcoSort 101-200/P165/2.jpg,EcoSort 101-200/P165/3.jpg,Auto-assigned
+P166,Detergent Bag (Bonus Tristar),Wrapper / Flexible Packaging,4.5,train,EcoSort 101-200,EcoSort 101-200/P166/1.jpg,EcoSort 101-200/P166/2.jpg,EcoSort 101-200/P166/3.jpg,Auto-assigned
+P167,Plastic Strapping / Twine,Rigid Part / Fragment,2.5,train,EcoSort 101-200,EcoSort 101-200/P167/1.jpg,EcoSort 101-200/P167/2.jpg,EcoSort 101-200/P167/3.jpg,Auto-assigned
+P168,Clear Plastic Pouch,Wrapper / Flexible Packaging,2.5,validation,EcoSort 101-200,EcoSort 101-200/P168/1.jpg,EcoSort 101-200/P168/2.jpg,EcoSort 101-200/P168/3.jpg,Auto-assigned
+P169,Plastic Straw,Straw / Utensil,1.0,train,EcoSort 101-200,EcoSort 101-200/P169/1.jpg,EcoSort 101-200/P169/2.jpg,EcoSort 101-200/P169/3.jpg,Auto-assigned
+P170,Crushed Clear Cup,Cup,4.0,train,EcoSort 101-200,EcoSort 101-200/P170/1.jpg,EcoSort 101-200/P170/2.jpg,EcoSort 101-200/P170/3.jpg,Auto-assigned
+P171,Snack Wrapper (Kurkure),Wrapper / Flexible Packaging,2.5,test,EcoSort 101-200,EcoSort 101-200/P171/1.jpg,EcoSort 101-200/P171/2.jpg,EcoSort 101-200/P171/3.jpg,Auto-assigned
+P172,Snack Wrapper (Lay's Paprika),Wrapper / Flexible Packaging,2.8,train,EcoSort 101-200,EcoSort 101-200/P172/1.jpg,EcoSort 101-200/P172/2.jpg,EcoSort 101-200/P172/3.jpg,Auto-assigned
+P173,Snack Wrapper (Lay's Masala),Wrapper / Flexible Packaging,3.0,train,EcoSort 101-200,EcoSort 101-200/P173/1.jpg,EcoSort 101-200/P173/2.jpg,EcoSort 101-200/P173/3.jpg,Auto-assigned
+P174,Snack Wrapper,Wrapper / Flexible Packaging,15.0,train,EcoSort 101-200,EcoSort 101-200/P174/1.jpg,EcoSort 101-200/P174/2.jpg,EcoSort 101-200/P174/3.jpg,Manually verified
+P175,Biscuit Wrapper,Wrapper / Flexible Packaging,15.0,train,EcoSort 101-200,EcoSort 101-200/P175/1.jpg,EcoSort 101-200/P175/2.jpg,EcoSort 101-200/P175/3.jpg,Manually verified
+P176,Crushed Clear Cup,Cup,5.0,validation,EcoSort 101-200,EcoSort 101-200/P176/1.jpg,EcoSort 101-200/P176/2.jpg,EcoSort 101-200/P176/3.jpg,Auto-assigned
+P177,Clear Cup with Seeds,Cup,5.5,train,EcoSort 101-200,EcoSort 101-200/P177/1.jpg,EcoSort 101-200/P177/2.jpg,EcoSort 101-200/P177/3.jpg,Auto-assigned
+P178,Snack Wrapper (Kurkure),Wrapper / Flexible Packaging,2.5,validation,EcoSort 101-200,EcoSort 101-200/P178/1.jpg,EcoSort 101-200/P178/2.jpg,EcoSort 101-200/P178/3.jpg,Auto-assigned
+P179,Biscuit Wrapper (Chocolatto),Wrapper / Flexible Packaging,1.5,test,EcoSort 101-200,EcoSort 101-200/P179/1.jpg,EcoSort 101-200/P179/2.jpg,EcoSort 101-200/P179/3.jpg,Auto-assigned
+P180,Biscuit Wrapper (Gluco),Wrapper / Flexible Packaging,1.8,validation,EcoSort 101-200,EcoSort 101-200/P180/1.jpg,EcoSort 101-200/P180/2.jpg,EcoSort 101-200/P180/3.jpg,Auto-assigned
+P181,Detergent Bag (Bonus Tristar),Wrapper / Flexible Packaging,4.5,test,EcoSort 101-200,EcoSort 101-200/P181/1.jpg,EcoSort 101-200/P181/2.jpg,EcoSort 101-200/P181/3.jpg,Auto-assigned
+P182,Plastic Strapping / Twine,Rigid Part / Fragment,2.5,train,EcoSort 101-200,EcoSort 101-200/P182/1.jpg,EcoSort 101-200/P182/2.jpg,EcoSort 101-200/P182/3.jpg,Auto-assigned
+P183,Clear Plastic Pouch,Wrapper / Flexible Packaging,2.5,train,EcoSort 101-200,EcoSort 101-200/P183/1.jpg,EcoSort 101-200/P183/2.jpg,EcoSort 101-200/P183/3.jpg,Auto-assigned
+P184,Plastic Straw,Straw / Utensil,1.0,test,EcoSort 101-200,EcoSort 101-200/P184/1.jpg,EcoSort 101-200/P184/2.jpg,EcoSort 101-200/P184/3.jpg,Auto-assigned
+P185,Dome Cup Lid (Crushed),Cap / Lid,3.0,train,EcoSort 101-200,EcoSort 101-200/P185/1.jpg,EcoSort 101-200/P185/2.jpg,EcoSort 101-200/P185/3.jpg,Auto-assigned
+P186,Snack Wrapper (Kurkure Chutney Chaska),Wrapper / Flexible Packaging,2.5,train,EcoSort 101-200,EcoSort 101-200/P186/1.jpg,EcoSort 101-200/P186/2.jpg,EcoSort 101-200/P186/3.jpg,Auto-assigned
+P187,Snack Wrapper (Lay's Paprika),Wrapper / Flexible Packaging,2.8,train,EcoSort 101-200,EcoSort 101-200/P187/1.jpg,EcoSort 101-200/P187/2.jpg,EcoSort 101-200/P187/3.jpg,Auto-assigned
+P188,Snack Wrapper (Lay's Masala),Wrapper / Flexible Packaging,3.0,train,EcoSort 101-200,EcoSort 101-200/P188/1.jpg,EcoSort 101-200/P188/2.jpg,EcoSort 101-200/P188/3.jpg,Auto-assigned
+P189,Plastic Bag,Bag / Film,15.0,train,EcoSort 101-200,EcoSort 101-200/P189/1.jpg,EcoSort 101-200/P189/2.jpg,EcoSort 101-200/P189/3.jpg,Manually verified
+P190,Snack Wrapper,Wrapper / Flexible Packaging,15.0,test,EcoSort 101-200,EcoSort 101-200/P190/1.jpg,EcoSort 101-200/P190/2.jpg,EcoSort 101-200/P190/3.jpg,Manually verified
+P191,Crushed Clear Cup,Cup,5.0,train,EcoSort 101-200,EcoSort 101-200/P191/1.jpg,EcoSort 101-200/P191/2.jpg,EcoSort 101-200/P191/3.jpg,Auto-assigned
+P192,Clear Cup with Seeds,Cup,5.5,train,EcoSort 101-200,EcoSort 101-200/P192/1.jpg,EcoSort 101-200/P192/2.jpg,EcoSort 101-200/P192/3.jpg,Auto-assigned
+P193,Snack Wrapper (Kurkure Chutney Chaska),Wrapper / Flexible Packaging,2.5,train,EcoSort 101-200,EcoSort 101-200/P193/1.jpg,EcoSort 101-200/P193/2.jpg,EcoSort 101-200/P193/3.jpg,Auto-assigned
+P194,Biscuit Wrapper (Bisconni Chocolatto),Wrapper / Flexible Packaging,1.5,train,EcoSort 101-200,EcoSort 101-200/P194/1.jpg,EcoSort 101-200/P194/2.jpg,EcoSort 101-200/P194/3.jpg,Auto-assigned
+P195,Biscuit Wrapper (Peek Freans Gluco),Wrapper / Flexible Packaging,1.8,train,EcoSort 101-200,EcoSort 101-200/P195/1.jpg,EcoSort 101-200/P195/2.jpg,EcoSort 101-200/P195/3.jpg,Auto-assigned
+P196,Beverage Label (Coca-Cola),Wrapper / Flexible Packaging,1.0,validation,EcoSort 101-200,EcoSort 101-200/P196/1.jpg,EcoSort 101-200/P196/2.jpg,EcoSort 101-200/P196/3.jpg,Auto-assigned
+P197,Hot Cup Lid,Cap / Lid,3.0,test,EcoSort 101-200,EcoSort 101-200/P197/1.jpg,EcoSort 101-200/P197/2.jpg,EcoSort 101-200/P197/3.jpg,Auto-assigned
+P198,Biscuit Wrapper (Extra),Wrapper / Flexible Packaging,2.0,train,EcoSort 101-200,EcoSort 101-200/P198/1.jpg,EcoSort 101-200/P198/2.jpg,EcoSort 101-200/P198/3.jpg,Auto-assigned
+P199,Bottle Cap (Cola Next),Cap / Lid,2.2,validation,EcoSort 101-200,EcoSort 101-200/P199/1.jpg,EcoSort 101-200/P199/2.jpg,EcoSort 101-200/P199/3.jpg,Auto-assigned
+P200,Plastic Bag,Bag / Film,4.5,train,EcoSort 101-200,EcoSort 101-200/P200/1.jpg,EcoSort 101-200/P200/2.jpg,EcoSort 101-200/P200/3.jpg,Manually verified
+P201,Blister Pack (Empty),Container / Tray,1.2,train,EcoSort 201-300,EcoSort 201-300/P201/1.jpg,EcoSort 201-300/P201/2.jpg,EcoSort 201-300/P201/3.jpg,Auto-assigned
+P202,Plastic Film Bag,Bag / Film,3.5,train,EcoSort 201-300,EcoSort 201-300/P202/1.jpg,EcoSort 201-300/P202/2.jpg,EcoSort 201-300/P202/3.jpg,Auto-assigned
+P203,Candy Wrapper (Khopra Gold),Wrapper / Flexible Packaging,1.0,train,EcoSort 201-300,EcoSort 201-300/P203/1.jpg,EcoSort 201-300/P203/2.jpg,EcoSort 201-300/P203/3.jpg,Auto-assigned
+P204,Beverage Bottle (7up),Bottle,22.0,train,EcoSort 201-300,EcoSort 201-300/P204/1.jpg,EcoSort 201-300/P204/2.jpg,EcoSort 201-300/P204/3.jpg,Auto-assigned
+P205,Bottle Cap (7up),Cap / Lid,2.1,train,EcoSort 201-300,EcoSort 201-300/P205/1.jpg,EcoSort 201-300/P205/2.jpg,EcoSort 201-300/P205/3.jpg,Auto-assigned
+P206,Plastic Film Bag,Bag / Film,3.0,train,EcoSort 201-300,EcoSort 201-300/P206/1.jpg,EcoSort 201-300/P206/2.jpg,EcoSort 201-300/P206/3.jpg,Auto-assigned
+P207,Plastic Film Bag,Bag / Film,4.5,train,EcoSort 201-300,EcoSort 201-300/P207/1.jpg,EcoSort 201-300/P207/2.jpg,EcoSort 201-300/P207/3.jpg,Auto-assigned
+P208,Snack Wrapper (Dal Biji Nimko),Wrapper / Flexible Packaging,2.0,train,EcoSort 201-300,EcoSort 201-300/P208/1.jpg,EcoSort 201-300/P208/2.jpg,EcoSort 201-300/P208/3.jpg,Auto-assigned
+P209,Biscuit Wrapper (Cocomo),Wrapper / Flexible Packaging,1.5,train,EcoSort 201-300,EcoSort 201-300/P209/1.jpg,EcoSort 201-300/P209/2.jpg,EcoSort 201-300/P209/3.jpg,Auto-assigned
+P210,Plastic Film Bag,Bag / Film,3.0,validation,EcoSort 201-300,EcoSort 201-300/P210/1.jpg,EcoSort 201-300/P210/2.jpg,EcoSort 201-300/P210/3.jpg,Auto-assigned
+P211,Plastic Film Bag (Shopping),Bag / Film,4.0,train,EcoSort 201-300,EcoSort 201-300/P211/1.jpg,EcoSort 201-300/P211/2.jpg,EcoSort 201-300/P211/3.jpg,Auto-assigned
+P212,Plastic Film Bag,Bag / Film,3.5,train,EcoSort 201-300,EcoSort 201-300/P212/1.jpg,EcoSort 201-300/P212/2.jpg,EcoSort 201-300/P212/3.jpg,Auto-assigned
+P213,Plastic Film Bag,Bag / Film,3.0,train,EcoSort 201-300,EcoSort 201-300/P213/1.jpg,EcoSort 201-300/P213/2.jpg,EcoSort 201-300/P213/3.jpg,Auto-assigned
+P214,Biscuit Wrapper (Tiger),Wrapper / Flexible Packaging,2.0,train,EcoSort 201-300,EcoSort 201-300/P214/1.jpg,EcoSort 201-300/P214/2.jpg,EcoSort 201-300/P214/3.jpg,Auto-assigned
+P215,Plastic Film Bag,Bag / Film,3.5,train,EcoSort 201-300,EcoSort 201-300/P215/1.jpg,EcoSort 201-300/P215/2.jpg,EcoSort 201-300/P215/3.jpg,Auto-assigned
+P216,Bottle Cap (7up),Cap / Lid,2.2,train,EcoSort 201-300,EcoSort 201-300/P216/1.jpg,EcoSort 201-300/P216/2.jpg,EcoSort 201-300/P216/3.jpg,Auto-assigned
+P217,Chocolate Wrapper (Cadbury),Wrapper / Flexible Packaging,2.0,train,EcoSort 201-300,EcoSort 201-300/P217/1.jpg,EcoSort 201-300/P217/2.jpg,EcoSort 201-300/P217/3.jpg,Auto-assigned
+P218,Candy Wrapper (Fanto),Wrapper / Flexible Packaging,1.0,train,EcoSort 201-300,EcoSort 201-300/P218/1.jpg,EcoSort 201-300/P218/2.jpg,EcoSort 201-300/P218/3.jpg,Auto-assigned
+P219,Plastic Film Bag,Bag / Film,4.5,train,EcoSort 201-300,EcoSort 201-300/P219/1.jpg,EcoSort 201-300/P219/2.jpg,EcoSort 201-300/P219/3.jpg,Auto-assigned
+P220,Biscuit Wrapper (Candi),Wrapper / Flexible Packaging,1.8,train,EcoSort 201-300,EcoSort 201-300/P220/1.jpg,EcoSort 201-300/P220/2.jpg,EcoSort 201-300/P220/3.jpg,Auto-assigned
+P221,Plastic Film Bag,Bag / Film,4.0,train,EcoSort 201-300,EcoSort 201-300/P221/1.jpg,EcoSort 201-300/P221/2.jpg,EcoSort 201-300/P221/3.jpg,Auto-assigned
+P222,Plastic Film Bag,Bag / Film,4.5,validation,EcoSort 201-300,EcoSort 201-300/P222/1.jpg,EcoSort 201-300/P222/2.jpg,EcoSort 201-300/P222/3.jpg,Auto-assigned
+P223,Candy Wrapper (Frooto Amrood),Wrapper / Flexible Packaging,1.0,train,EcoSort 201-300,EcoSort 201-300/P223/1.jpg,EcoSort 201-300/P223/2.jpg,EcoSort 201-300/P223/3.jpg,Auto-assigned
+P224,Candy Wrapper (Lazer),Wrapper / Flexible Packaging,1.0,train,EcoSort 201-300,EcoSort 201-300/P224/1.jpg,EcoSort 201-300/P224/2.jpg,EcoSort 201-300/P224/3.jpg,Auto-assigned
+P225,Pan Masala Sachet (Gogo),Wrapper / Flexible Packaging,1.5,train,EcoSort 201-300,EcoSort 201-300/P225/1.jpg,EcoSort 201-300/P225/2.jpg,EcoSort 201-300/P225/3.jpg,Auto-assigned
+P226,Bottle Cap (Sprite),Cap / Lid,2.2,train,EcoSort 201-300,EcoSort 201-300/P226/1.jpg,EcoSort 201-300/P226/2.jpg,EcoSort 201-300/P226/3.jpg,Auto-assigned
+P227,Clear Cup (Crushed),Cup,4.5,validation,EcoSort 201-300,EcoSort 201-300/P227/1.jpg,EcoSort 201-300/P227/2.jpg,EcoSort 201-300/P227/3.jpg,Auto-assigned
+P228,Plastic Film Bag,Bag / Film,3.0,train,EcoSort 201-300,EcoSort 201-300/P228/1.jpg,EcoSort 201-300/P228/2.jpg,EcoSort 201-300/P228/3.jpg,Auto-assigned
+P229,Clear Cup Base & Straw,Rigid Part / Fragment,3.0,train,EcoSort 201-300,EcoSort 201-300/P229/1.jpg,EcoSort 201-300/P229/2.jpg,EcoSort 201-300/P229/3.jpg,Auto-assigned
+P230,Clear Cup (Crushed),Cup,5.0,test,EcoSort 201-300,EcoSort 201-300/P230/1.jpg,EcoSort 201-300/P230/2.jpg,EcoSort 201-300/P230/3.jpg,Auto-assigned
+P231,Dome Cup Lid,Cap / Lid,3.0,test,EcoSort 201-300,EcoSort 201-300/P231/1.jpg,EcoSort 201-300/P231/2.jpg,EcoSort 201-300/P231/3.jpg,Auto-assigned
+P232,Plastic Spoon,Straw / Utensil,2.5,train,EcoSort 201-300,EcoSort 201-300/P232/1.jpg,EcoSort 201-300/P232/2.jpg,EcoSort 201-300/P232/3.jpg,Auto-assigned
+P233,Plastic Straw,Straw / Utensil,1.0,train,EcoSort 201-300,EcoSort 201-300/P233/1.jpg,EcoSort 201-300/P233/2.jpg,EcoSort 201-300/P233/3.jpg,Auto-assigned
+P234,Plastic Film Bag,Bag / Film,3.5,train,EcoSort 201-300,EcoSort 201-300/P234/1.jpg,EcoSort 201-300/P234/2.jpg,EcoSort 201-300/P234/3.jpg,Auto-assigned
+P235,Plastic Spoon,Straw / Utensil,2.5,validation,EcoSort 201-300,EcoSort 201-300/P235/1.jpg,EcoSort 201-300/P235/2.jpg,EcoSort 201-300/P235/3.jpg,Auto-assigned
+P236,Clear Cup,Cup,5.0,train,EcoSort 201-300,EcoSort 201-300/P236/1.jpg,EcoSort 201-300/P236/2.jpg,EcoSort 201-300/P236/3.jpg,Auto-assigned
+P237,Plastic Medium Cup,Cup,3.0,train,EcoSort 201-300,EcoSort 201-300/P237/1.jpg,EcoSort 201-300/P237/2.jpg,EcoSort 201-300/P237/3.jpg,Manually verified
+P238,Plastic Straw,Straw / Utensil,1.0,validation,EcoSort 201-300,EcoSort 201-300/P238/1.jpg,EcoSort 201-300/P238/2.jpg,EcoSort 201-300/P238/3.jpg,Auto-assigned
+P239,Plastic Water Bottle,Bottle,4.0,train,EcoSort 201-300,EcoSort 201-300/P239/1.jpg,EcoSort 201-300/P239/2.jpg,EcoSort 201-300/P239/3.jpg,Manually verified
+P240,Clear Cup,Cup,5.0,validation,EcoSort 201-300,EcoSort 201-300/P240/1.jpg,EcoSort 201-300/P240/2.jpg,EcoSort 201-300/P240/3.jpg,Auto-assigned
+P241,Sachet (Sukoon Ispaghol),Wrapper / Flexible Packaging,1.5,train,EcoSort 201-300,EcoSort 201-300/P241/1.jpg,EcoSort 201-300/P241/2.jpg,EcoSort 201-300/P241/3.jpg,Auto-assigned
+P242,Biscuit Wrapper (Mayfair Cafe),Wrapper / Flexible Packaging,2.0,test,EcoSort 201-300,EcoSort 201-300/P242/1.jpg,EcoSort 201-300/P242/2.jpg,EcoSort 201-300/P242/3.jpg,Auto-assigned
+P243,Jelly Wrapper (Gofy),Wrapper / Flexible Packaging,1.0,train,EcoSort 201-300,EcoSort 201-300/P243/1.jpg,EcoSort 201-300/P243/2.jpg,EcoSort 201-300/P243/3.jpg,Auto-assigned
+P244,Water Bottle Segment (Aqua Flosta),Rigid Part / Fragment,5.0,test,EcoSort 201-300,EcoSort 201-300/P244/1.jpg,EcoSort 201-300/P244/2.jpg,EcoSort 201-300/P244/3.jpg,Auto-assigned
+P245,Clear Cup,Cup,4.0,train,EcoSort 201-300,EcoSort 201-300/P245/1.jpg,EcoSort 201-300/P245/2.jpg,EcoSort 201-300/P245/3.jpg,Auto-assigned
+P246,Snack Wrapper (Ideal Super Sixer),Wrapper / Flexible Packaging,2.0,test,EcoSort 201-300,EcoSort 201-300/P246/1.jpg,EcoSort 201-300/P246/2.jpg,EcoSort 201-300/P246/3.jpg,Auto-assigned
+P247,Clear Cup Base (Crushed),Rigid Part / Fragment,3.0,train,EcoSort 201-300,EcoSort 201-300/P247/1.jpg,EcoSort 201-300/P247/2.jpg,EcoSort 201-300/P247/3.jpg,Auto-assigned
+P248,Clear Cup Base (Crushed),Rigid Part / Fragment,3.5,train,EcoSort 201-300,EcoSort 201-300/P248/1.jpg,EcoSort 201-300/P248/2.jpg,EcoSort 201-300/P248/3.jpg,Auto-assigned
+P249,Dome Cup Lid with Stick,Cap / Lid,4.0,train,EcoSort 201-300,EcoSort 201-300/P249/1.jpg,EcoSort 201-300/P249/2.jpg,EcoSort 201-300/P249/3.jpg,Auto-assigned
+P250,Foil Wrapper Fragment,Wrapper / Flexible Packaging,1.5,train,EcoSort 201-300,EcoSort 201-300/P250/1.jpg,EcoSort 201-300/P250/2.jpg,EcoSort 201-300/P250/3.jpg,Auto-assigned
+P251,Snack Wrapper (Jungle Pops),Wrapper / Flexible Packaging,2.5,train,EcoSort 201-300,EcoSort 201-300/P251/1.jpg,EcoSort 201-300/P251/2.jpg,EcoSort 201-300/P251/3.jpg,Auto-assigned
+P252,Snack Wrapper (Dingalz),Wrapper / Flexible Packaging,2.5,test,EcoSort 201-300,EcoSort 201-300/P252/1.jpg,EcoSort 201-300/P252/2.jpg,EcoSort 201-300/P252/3.jpg,Auto-assigned
+P253,Biscuit Wrapper (Red/Yellow),Wrapper / Flexible Packaging,2.0,validation,EcoSort 201-300,EcoSort 201-300/P253/1.jpg,EcoSort 201-300/P253/2.jpg,EcoSort 201-300/P253/3.jpg,Auto-assigned
+P254,Bottle Label (GOS),Wrapper / Flexible Packaging,1.0,test,EcoSort 201-300,EcoSort 201-300/P254/1.jpg,EcoSort 201-300/P254/2.jpg,EcoSort 201-300/P254/3.jpg,Auto-assigned
+P255,Clear Cup Lid (Crushed),Cap / Lid,2.5,train,EcoSort 201-300,EcoSort 201-300/P255/1.jpg,EcoSort 201-300/P255/2.jpg,EcoSort 201-300/P255/3.jpg,Auto-assigned
+P256,Plastic Bag,Bag / Film,4.0,validation,EcoSort 201-300,EcoSort 201-300/P256/1.jpg,EcoSort 201-300/P256/2.jpg,EcoSort 201-300/P256/3.jpg,Manually verified
+P257,Clear Cup with Stickers,Cup,5.0,train,EcoSort 201-300,EcoSort 201-300/P257/1.jpg,EcoSort 201-300/P257/2.jpg,EcoSort 201-300/P257/3.jpg,Auto-assigned
+P258,Clear Plastic Tray (Ridged),Container / Tray,4.5,train,EcoSort 201-300,EcoSort 201-300/P258/1.jpg,EcoSort 201-300/P258/2.jpg,EcoSort 201-300/P258/3.jpg,Auto-assigned
+P259,Water Bottle (Aquafina),Bottle,12.0,train,EcoSort 201-300,EcoSort 201-300/P259/1.jpg,EcoSort 201-300/P259/2.jpg,EcoSort 201-300/P259/3.jpg,Auto-assigned
+P260,Bottle Cap (Aquafina),Cap / Lid,2.2,train,EcoSort 201-300,EcoSort 201-300/P260/1.jpg,EcoSort 201-300/P260/2.jpg,EcoSort 201-300/P260/3.jpg,Auto-assigned
+P261,Plastic Film Bag,Bag / Film,3.0,train,EcoSort 201-300,EcoSort 201-300/P261/1.jpg,EcoSort 201-300/P261/2.jpg,EcoSort 201-300/P261/3.jpg,Auto-assigned
+P262,Clear Cup (Residue),Cup,4.5,train,EcoSort 201-300,EcoSort 201-300/P262/1.jpg,EcoSort 201-300/P262/2.jpg,EcoSort 201-300/P262/3.jpg,Auto-assigned
+P263,Plastic Straw,Straw / Utensil,1.0,train,EcoSort 201-300,EcoSort 201-300/P263/1.jpg,EcoSort 201-300/P263/2.jpg,EcoSort 201-300/P263/3.jpg,Auto-assigned
+P264,Dome Cup Lid,Cap / Lid,3.0,train,EcoSort 201-300,EcoSort 201-300/P264/1.jpg,EcoSort 201-300/P264/2.jpg,EcoSort 201-300/P264/3.jpg,Auto-assigned
+P265,Snack Wrapper (Cornetto),Wrapper / Flexible Packaging,2.0,train,EcoSort 201-300,EcoSort 201-300/P265/1.jpg,EcoSort 201-300/P265/2.jpg,EcoSort 201-300/P265/3.jpg,Auto-assigned
+P266,Biscuit Wrapper (Daydream),Wrapper / Flexible Packaging,2.0,train,EcoSort 201-300,EcoSort 201-300/P266/1.jpg,EcoSort 201-300/P266/2.jpg,EcoSort 201-300/P266/3.jpg,Auto-assigned
+P267,Biscuit Wrapper (Bisconni),Wrapper / Flexible Packaging,2.0,train,EcoSort 201-300,EcoSort 201-300/P267/1.jpg,EcoSort 201-300/P267/2.jpg,EcoSort 201-300/P267/3.jpg,Auto-assigned
+P268,Tea Sachet (Brooke Bond),Wrapper / Flexible Packaging,2.5,test,EcoSort 201-300,EcoSort 201-300/P268/1.jpg,EcoSort 201-300/P268/2.jpg,EcoSort 201-300/P268/3.jpg,Auto-assigned
+P269,Biscuit Wrapper (Choco Lava),Wrapper / Flexible Packaging,2.5,train,EcoSort 201-300,EcoSort 201-300/P269/1.jpg,EcoSort 201-300/P269/2.jpg,EcoSort 201-300/P269/3.jpg,Auto-assigned
+P270,Plastic Film Bag,Bag / Film,3.0,train,EcoSort 201-300,EcoSort 201-300/P270/1.jpg,EcoSort 201-300/P270/2.jpg,EcoSort 201-300/P270/3.jpg,Auto-assigned
+P271,Snack Wrapper (Slanty),Wrapper / Flexible Packaging,2.0,train,EcoSort 201-300,EcoSort 201-300/P271/1.jpg,EcoSort 201-300/P271/2.jpg,EcoSort 201-300/P271/3.jpg,Auto-assigned
+P272,Biscuit Wrapper (Oreo),Wrapper / Flexible Packaging,2.0,train,EcoSort 201-300,EcoSort 201-300/P272/1.jpg,EcoSort 201-300/P272/2.jpg,EcoSort 201-300/P272/3.jpg,Auto-assigned
+P273,Biscuit Wrapper (Milcolu),Wrapper / Flexible Packaging,2.5,train,EcoSort 201-300,EcoSort 201-300/P273/1.jpg,EcoSort 201-300/P273/2.jpg,EcoSort 201-300/P273/3.jpg,Auto-assigned
+P274,Biscuit Wrapper (Milcolu),Wrapper / Flexible Packaging,2.5,train,EcoSort 201-300,EcoSort 201-300/P274/1.jpg,EcoSort 201-300/P274/2.jpg,EcoSort 201-300/P274/3.jpg,Auto-assigned
+P275,Biscuit Wrapper (Novative),Wrapper / Flexible Packaging,2.0,train,EcoSort 201-300,EcoSort 201-300/P275/1.jpg,EcoSort 201-300/P275/2.jpg,EcoSort 201-300/P275/3.jpg,Auto-assigned
+P276,Plastic Film Bag,Bag / Film,3.0,test,EcoSort 201-300,EcoSort 201-300/P276/1.jpg,EcoSort 201-300/P276/2.jpg,EcoSort 201-300/P276/3.jpg,Auto-assigned
+P277,Plastic Film Bag,Bag / Film,3.5,train,EcoSort 201-300,EcoSort 201-300/P277/1.jpg,EcoSort 201-300/P277/2.jpg,EcoSort 201-300/P277/3.jpg,Auto-assigned
+P278,Plastic Film Bag (Tied),Bag / Film,4.0,train,EcoSort 201-300,EcoSort 201-300/P278/1.jpg,EcoSort 201-300/P278/2.jpg,EcoSort 201-300/P278/3.jpg,Auto-assigned
+P279,Plastic Film Bag,Bag / Film,3.0,validation,EcoSort 201-300,EcoSort 201-300/P279/1.jpg,EcoSort 201-300/P279/2.jpg,EcoSort 201-300/P279/3.jpg,Auto-assigned
+P280,Plastic Film Bag,Bag / Film,5.0,train,EcoSort 201-300,EcoSort 201-300/P280/1.jpg,EcoSort 201-300/P280/2.jpg,EcoSort 201-300/P280/3.jpg,Auto-assigned
+P281,Can Label (Coca-Cola),Wrapper / Flexible Packaging,1.0,train,EcoSort 201-300,EcoSort 201-300/P281/1.jpg,EcoSort 201-300/P281/2.jpg,EcoSort 201-300/P281/3.jpg,Auto-assigned
+P282,Chocolate Wrapper (Knoppers),Wrapper / Flexible Packaging,2.0,test,EcoSort 201-300,EcoSort 201-300/P282/1.jpg,EcoSort 201-300/P282/2.jpg,EcoSort 201-300/P282/3.jpg,Auto-assigned
+P283,Toy Packaging (Light Clay),Wrapper / Flexible Packaging,2.5,train,EcoSort 201-300,EcoSort 201-300/P283/1.jpg,EcoSort 201-300/P283/2.jpg,EcoSort 201-300/P283/3.jpg,Auto-assigned
+P284,Shattered Clear Cup Lid,Cap / Lid,2.5,test,EcoSort 201-300,EcoSort 201-300/P284/1.jpg,EcoSort 201-300/P284/2.jpg,EcoSort 201-300/P284/3.jpg,Auto-assigned
+P285,Plastic Tube/Straw,Straw / Utensil,1.5,train,EcoSort 201-300,EcoSort 201-300/P285/1.jpg,EcoSort 201-300/P285/2.jpg,EcoSort 201-300/P285/3.jpg,Auto-assigned
+P286,Plastic Straw,Straw / Utensil,1.0,test,EcoSort 201-300,EcoSort 201-300/P286/1.jpg,EcoSort 201-300/P286/2.jpg,EcoSort 201-300/P286/3.jpg,Auto-assigned
+P287,Plastic Tube/Straw,Straw / Utensil,1.5,train,EcoSort 201-300,EcoSort 201-300/P287/1.jpg,EcoSort 201-300/P287/2.jpg,EcoSort 201-300/P287/3.jpg,Auto-assigned
+P288,Plastic Straw,Straw / Utensil,1.0,train,EcoSort 201-300,EcoSort 201-300/P288/1.jpg,EcoSort 201-300/P288/2.jpg,EcoSort 201-300/P288/3.jpg,Auto-assigned
+P289,Plastic Bag,Bag / Film,4.5,train,EcoSort 201-300,EcoSort 201-300/P289/1.jpg,EcoSort 201-300/P289/2.jpg,EcoSort 201-300/P289/3.jpg,Manually verified
+P290,Clear Cup (Crushed),Cup,5.0,train,EcoSort 201-300,EcoSort 201-300/P290/1.jpg,EcoSort 201-300/P290/2.jpg,EcoSort 201-300/P290/3.jpg,Auto-assigned
+P291,Plastic Straw,Straw / Utensil,1.0,train,EcoSort 201-300,EcoSort 201-300/P291/1.jpg,EcoSort 201-300/P291/2.jpg,EcoSort 201-300/P291/3.jpg,Auto-assigned
+P292,Shattered Clear Cup Frag,Rigid Part / Fragment,2.5,train,EcoSort 201-300,EcoSort 201-300/P292/1.jpg,EcoSort 201-300/P292/2.jpg,EcoSort 201-300/P292/3.jpg,Auto-assigned
+P293,1.5 L Coca-Cola bottle (no label),Bottle,4.0,train,EcoSort 201-300,EcoSort 201-300/P293/1.jpg,EcoSort 201-300/P293/2.jpg,EcoSort 201-300/P293/3.jpg,Auto-assigned
+P294,Shattered Clear Cup Base,Rigid Part / Fragment,2.0,train,EcoSort 201-300,EcoSort 201-300/P294/1.jpg,EcoSort 201-300/P294/2.jpg,EcoSort 201-300/P294/3.jpg,Auto-assigned
+P295,Plastic Film Bag,Bag / Film,3.0,train,EcoSort 201-300,EcoSort 201-300/P295/1.jpg,EcoSort 201-300/P295/2.jpg,EcoSort 201-300/P295/3.jpg,Auto-assigned
+P296,Dome Cup Lid (with Leaves),Cap / Lid,3.0,test,EcoSort 201-300,EcoSort 201-300/P296/1.jpg,EcoSort 201-300/P296/2.jpg,EcoSort 201-300/P296/3.jpg,Auto-assigned
+P297,Dome Cup Lid,Cap / Lid,3.0,train,EcoSort 201-300,EcoSort 201-300/P297/1.jpg,EcoSort 201-300/P297/2.jpg,EcoSort 201-300/P297/3.jpg,Auto-assigned
+P298,Plastic Straw (Thick),Straw / Utensil,1.5,train,EcoSort 201-300,EcoSort 201-300/P298/1.jpg,EcoSort 201-300/P298/2.jpg,EcoSort 201-300/P298/3.jpg,Auto-assigned
+P299,Clear Cup (Dusty),Cup,5.0,train,EcoSort 201-300,EcoSort 201-300/P299/1.jpg,EcoSort 201-300/P299/2.jpg,EcoSort 201-300/P299/3.jpg,Auto-assigned
+P300,Lay's Snack Wrapper,Wrapper / Flexible Packaging,4.5,train,EcoSort 201-300,EcoSort 201-300/P300/1.jpg,EcoSort 201-300/P300/2.jpg,EcoSort 201-300/P300/3.jpg,Manually verified
+P301,Dome Cup Lid,Cap / Lid,3.0,train,EcoSort 301-400,EcoSort 301-400/P301/1.jpg,EcoSort 301-400/P301/2.jpg,EcoSort 301-400/P301/3.jpg,Auto-assigned
+P302,Snack Wrapper (CupKake),Wrapper / Flexible Packaging,2.0,validation,EcoSort 301-400,EcoSort 301-400/P302/1.jpg,EcoSort 301-400/P302/2.jpg,EcoSort 301-400/P302/3.jpg,Auto-assigned
+P303,Blister Pack (Choc. Beans),Container / Tray,2.5,test,EcoSort 301-400,EcoSort 301-400/P303/1.jpg,EcoSort 301-400/P303/2.jpg,EcoSort 301-400/P303/3.jpg,Auto-assigned
+P304,Ghee/Oil Flexible Packet,Wrapper / Flexible Packaging,15.0,train,EcoSort 301-400,EcoSort 301-400/P304/1.jpg,EcoSort 301-400/P304/2.jpg,EcoSort 301-400/P304/3.jpg,Manually verified
+P305,Cup Seal (Foil/Plastic),Wrapper / Flexible Packaging,1.0,train,EcoSort 301-400,EcoSort 301-400/P305/1.jpg,EcoSort 301-400/P305/2.jpg,EcoSort 301-400/P305/3.jpg,Auto-assigned
+P306,Plastic Tube/Straw,Straw / Utensil,1.5,train,EcoSort 301-400,EcoSort 301-400/P306/1.jpg,EcoSort 301-400/P306/2.jpg,EcoSort 301-400/P306/3.jpg,Auto-assigned
+P307,Plastic Fork,Straw / Utensil,3.0,train,EcoSort 301-400,EcoSort 301-400/P307/1.jpg,EcoSort 301-400/P307/2.jpg,EcoSort 301-400/P307/3.jpg,Auto-assigned
+P308,Cup Seal (Foil/Plastic),Wrapper / Flexible Packaging,1.0,validation,EcoSort 301-400,EcoSort 301-400/P308/1.jpg,EcoSort 301-400/P308/2.jpg,EcoSort 301-400/P308/3.jpg,Auto-assigned
+P309,Snack Wrapper (Frisky),Wrapper / Flexible Packaging,2.5,test,EcoSort 301-400,EcoSort 301-400/P309/1.jpg,EcoSort 301-400/P309/2.jpg,EcoSort 301-400/P309/3.jpg,Auto-assigned
+P310,Bottle Cap Ring,Cap / Lid,0.5,train,EcoSort 301-400,EcoSort 301-400/P310/1.jpg,EcoSort 301-400/P310/2.jpg,EcoSort 301-400/P310/3.jpg,Auto-assigned
+P311,Plastic Film Wrap (Opaque),Bag / Film,3.0,test,EcoSort 301-400,EcoSort 301-400/P311/1.jpg,EcoSort 301-400/P311/2.jpg,EcoSort 301-400/P311/3.jpg,Auto-assigned
+P312,Clear Cup,Cup,5.0,train,EcoSort 301-400,EcoSort 301-400/P312/1.jpg,EcoSort 301-400/P312/2.jpg,EcoSort 301-400/P312/3.jpg,Auto-assigned
+P313,Clear Cup (Inside View),Cup,5.0,test,EcoSort 301-400,EcoSort 301-400/P313/1.jpg,EcoSort 301-400/P313/2.jpg,EcoSort 301-400/P313/3.jpg,Auto-assigned
+P314,Dome Cup Lid,Cap / Lid,3.0,train,EcoSort 301-400,EcoSort 301-400/P314/1.jpg,EcoSort 301-400/P314/2.jpg,EcoSort 301-400/P314/3.jpg,Auto-assigned
+P315,Plastic Straw,Straw / Utensil,1.5,validation,EcoSort 301-400,EcoSort 301-400/P315/1.jpg,EcoSort 301-400/P315/2.jpg,EcoSort 301-400/P315/3.jpg,Auto-assigned
+P316,Dome Cup Lid,Cap / Lid,3.0,test,EcoSort 301-400,EcoSort 301-400/P316/1.jpg,EcoSort 301-400/P316/2.jpg,EcoSort 301-400/P316/3.jpg,Auto-assigned
+P317,Plastic Straw,Straw / Utensil,1.5,train,EcoSort 301-400,EcoSort 301-400/P317/1.jpg,EcoSort 301-400/P317/2.jpg,EcoSort 301-400/P317/3.jpg,Auto-assigned
+P318,Plastic Bag (Torn),Bag / Film,4.0,train,EcoSort 301-400,EcoSort 301-400/P318/1.jpg,EcoSort 301-400/P318/2.jpg,EcoSort 301-400/P318/3.jpg,Auto-assigned
+P319,Microwave Container Lid,Cap / Lid,6.0,train,EcoSort 301-400,EcoSort 301-400/P319/1.jpg,EcoSort 301-400/P319/2.jpg,EcoSort 301-400/P319/3.jpg,Auto-assigned
+P320,Cup with Dome Lid (Muddy),Cap / Lid,8.0,train,EcoSort 301-400,EcoSort 301-400/P320/1.jpg,EcoSort 301-400/P320/2.jpg,EcoSort 301-400/P320/3.jpg,Auto-assigned
+P321,Detergent Sachet (Brite),Wrapper / Flexible Packaging,2.5,test,EcoSort 301-400,EcoSort 301-400/P321/1.jpg,EcoSort 301-400/P321/2.jpg,EcoSort 301-400/P321/3.jpg,Auto-assigned
+P322,Snack Wrapper (Lays),Wrapper / Flexible Packaging,3.0,train,EcoSort 301-400,EcoSort 301-400/P322/1.jpg,EcoSort 301-400/P322/2.jpg,EcoSort 301-400/P322/3.jpg,Auto-assigned
+P323,Clear Cup (Crushed base),Rigid Part / Fragment,5.0,train,EcoSort 301-400,EcoSort 301-400/P323/1.jpg,EcoSort 301-400/P323/2.jpg,EcoSort 301-400/P323/3.jpg,Auto-assigned
+P324,Tissue Pack (Rose Petal),Wrapper / Flexible Packaging,3.5,train,EcoSort 301-400,EcoSort 301-400/P324/1.jpg,EcoSort 301-400/P324/2.jpg,EcoSort 301-400/P324/3.jpg,Auto-assigned
+P325,Large Plastic Shake Cup,Cup,2.5,train,EcoSort 301-400,EcoSort 301-400/P325/1.jpg,EcoSort 301-400/P325/2.jpg,EcoSort 301-400/P325/3.jpg,Manually verified
+P326,Oil Pouch (Salva),Wrapper / Flexible Packaging,4.0,train,EcoSort 301-400,EcoSort 301-400/P326/1.jpg,EcoSort 301-400/P326/2.jpg,EcoSort 301-400/P326/3.jpg,Auto-assigned
+P327,Plastic Bag,Bag / Film,9.5,train,EcoSort 301-400,EcoSort 301-400/P327/1.jpg,EcoSort 301-400/P327/2.jpg,EcoSort 301-400/P327/3.jpg,Manually verified
+P328,Cleaner Bottle (Johnson),Bottle,25.0,test,EcoSort 301-400,EcoSort 301-400/P328/1.jpg,EcoSort 301-400/P328/2.jpg,EcoSort 301-400/P328/3.jpg,Auto-assigned
+P329,Clear Cup,Cup,5.0,test,EcoSort 301-400,EcoSort 301-400/P329/1.jpg,EcoSort 301-400/P329/2.jpg,EcoSort 301-400/P329/3.jpg,Auto-assigned
+P330,Food Container (Dates),Container / Tray,18.0,train,EcoSort 301-400,EcoSort 301-400/P330/1.jpg,EcoSort 301-400/P330/2.jpg,EcoSort 301-400/P330/3.jpg,Auto-assigned
+P331,Blister Packaging,Wrapper / Flexible Packaging,15.0,validation,EcoSort 301-400,EcoSort 301-400/P331/1.jpg,EcoSort 301-400/P331/2.jpg,EcoSort 301-400/P331/3.jpg,Auto-assigned
+P332,Ice Lolly Wrapper (Omore),Wrapper / Flexible Packaging,1.5,train,EcoSort 301-400,EcoSort 301-400/P332/1.jpg,EcoSort 301-400/P332/2.jpg,EcoSort 301-400/P332/3.jpg,Auto-assigned
+P333,Chocolate Wrapper (Cadbury),Wrapper / Flexible Packaging,2.0,validation,EcoSort 301-400,EcoSort 301-400/P333/1.jpg,EcoSort 301-400/P333/2.jpg,EcoSort 301-400/P333/3.jpg,Auto-assigned
+P334,Wafer Wrapper (Frisky),Wrapper / Flexible Packaging,2.5,train,EcoSort 301-400,EcoSort 301-400/P334/1.jpg,EcoSort 301-400/P334/2.jpg,EcoSort 301-400/P334/3.jpg,Auto-assigned
+P335,Plastic Film Bag,Bag / Film,3.0,train,EcoSort 301-400,EcoSort 301-400/P335/1.jpg,EcoSort 301-400/P335/2.jpg,EcoSort 301-400/P335/3.jpg,Auto-assigned
+P336,Crushed Clear Cup Base,Rigid Part / Fragment,4.0,train,EcoSort 301-400,EcoSort 301-400/P336/1.jpg,EcoSort 301-400/P336/2.jpg,EcoSort 301-400/P336/3.jpg,Auto-assigned
+P337,Plastic Film Bag,Bag / Film,3.0,train,EcoSort 301-400,EcoSort 301-400/P337/1.jpg,EcoSort 301-400/P337/2.jpg,EcoSort 301-400/P337/3.jpg,Auto-assigned
+P338,Detergent Flexible Packet,Wrapper / Flexible Packaging,2.5,train,EcoSort 301-400,EcoSort 301-400/P338/1.jpg,EcoSort 301-400/P338/2.jpg,EcoSort 301-400/P338/3.jpg,Manually verified
+P339,Bread Wrapper (Gourmet),Wrapper / Flexible Packaging,4.0,train,EcoSort 301-400,EcoSort 301-400/P339/1.jpg,EcoSort 301-400/P339/2.jpg,EcoSort 301-400/P339/3.jpg,Auto-assigned
+P340,Clear Cup (Wet),Cup,5.0,test,EcoSort 301-400,EcoSort 301-400/P340/1.jpg,EcoSort 301-400/P340/2.jpg,EcoSort 301-400/P340/3.jpg,Auto-assigned
+P341,Plastic Pipe,Rigid Part / Fragment,3.5,train,EcoSort 301-400,EcoSort 301-400/P341/1.jpg,EcoSort 301-400/P341/2.jpg,EcoSort 301-400/P341/3.jpg,Manually verified
+P342,Hinged Food Container,Container / Tray,10.0,validation,EcoSort 301-400,EcoSort 301-400/P342/1.jpg,EcoSort 301-400/P342/2.jpg,EcoSort 301-400/P342/3.jpg,Auto-assigned
+P343,Snack Wrapper (Chocolatto),Wrapper / Flexible Packaging,2.0,validation,EcoSort 301-400,EcoSort 301-400/P343/1.jpg,EcoSort 301-400/P343/2.jpg,EcoSort 301-400/P343/3.jpg,Auto-assigned
+P344,Measuring Cup,Cup,2.0,validation,EcoSort 301-400,EcoSort 301-400/P344/1.jpg,EcoSort 301-400/P344/2.jpg,EcoSort 301-400/P344/3.jpg,Auto-assigned
+P345,Crushed Clear Cup,Cup,5.0,train,EcoSort 301-400,EcoSort 301-400/P345/1.jpg,EcoSort 301-400/P345/2.jpg,EcoSort 301-400/P345/3.jpg,Auto-assigned
+P346,Biscuit Wrapper (Rio),Wrapper / Flexible Packaging,2.5,validation,EcoSort 301-400,EcoSort 301-400/P346/1.jpg,EcoSort 301-400/P346/2.jpg,EcoSort 301-400/P346/3.jpg,Auto-assigned
+P347,Plastic Container Lid/Cover,Cap / Lid,8.0,validation,EcoSort 301-400,EcoSort 301-400/P347/1.jpg,EcoSort 301-400/P347/2.jpg,EcoSort 301-400/P347/3.jpg,Manually verified
+P348,Snack Wrapper (Nimko),Wrapper / Flexible Packaging,3.0,validation,EcoSort 301-400,EcoSort 301-400/P348/1.jpg,EcoSort 301-400/P348/2.jpg,EcoSort 301-400/P348/3.jpg,Auto-assigned
+P349,Plastic Film Bag,Bag / Film,3.0,validation,EcoSort 301-400,EcoSort 301-400/P349/1.jpg,EcoSort 301-400/P349/2.jpg,EcoSort 301-400/P349/3.jpg,Auto-assigned
+P350,Plastic Carrier Bag,Bag / Film,4.0,train,EcoSort 301-400,EcoSort 301-400/P350/1.jpg,EcoSort 301-400/P350/2.jpg,EcoSort 301-400/P350/3.jpg,Auto-assigned
+P351,Plastic Tube/Straw,Straw / Utensil,1.5,validation,EcoSort 301-400,EcoSort 301-400/P351/1.jpg,EcoSort 301-400/P351/2.jpg,EcoSort 301-400/P351/3.jpg,Auto-assigned
+P352,Square Food Container (Base),Container / Tray,8.0,train,EcoSort 301-400,EcoSort 301-400/P352/1.jpg,EcoSort 301-400/P352/2.jpg,EcoSort 301-400/P352/3.jpg,Auto-assigned
+P353,Blister Packaging (Small),Wrapper / Flexible Packaging,3.0,train,EcoSort 301-400,EcoSort 301-400/P353/1.jpg,EcoSort 301-400/P353/2.jpg,EcoSort 301-400/P353/3.jpg,Auto-assigned
+P354,Specimen Container (Urine Cup),Cup,10.0,train,EcoSort 301-400,EcoSort 301-400/P354/1.jpg,EcoSort 301-400/P354/2.jpg,EcoSort 301-400/P354/3.jpg,Auto-assigned
+P355,Cup Lid (Lotus Sundae),Cap / Lid,3.0,test,EcoSort 301-400,EcoSort 301-400/P355/1.jpg,EcoSort 301-400/P355/2.jpg,EcoSort 301-400/P355/3.jpg,Auto-assigned
+P356,Plastic Film/Bag,Bag / Film,4.0,train,EcoSort 301-400,EcoSort 301-400/P356/1.jpg,EcoSort 301-400/P356/2.jpg,EcoSort 301-400/P356/3.jpg,Auto-assigned
+P357,Snack Wrapper (Kurkure),Wrapper / Flexible Packaging,2.5,test,EcoSort 301-400,EcoSort 301-400/P357/1.jpg,EcoSort 301-400/P357/2.jpg,EcoSort 301-400/P357/3.jpg,Auto-assigned
+P358,Biscuit Wrapper (Sooper),Wrapper / Flexible Packaging,2.0,validation,EcoSort 301-400,EcoSort 301-400/P358/1.jpg,EcoSort 301-400/P358/2.jpg,EcoSort 301-400/P358/3.jpg,Auto-assigned
+P359,Plastic Spoon,Straw / Utensil,2.5,train,EcoSort 301-400,EcoSort 301-400/P359/1.jpg,EcoSort 301-400/P359/2.jpg,EcoSort 301-400/P359/3.jpg,Auto-assigned
+P360,Beverage Bottle (Pepsi),Bottle,22.0,test,EcoSort 301-400,EcoSort 301-400/P360/1.jpg,EcoSort 301-400/P360/2.jpg,EcoSort 301-400/P360/3.jpg,Auto-assigned
+P361,Bottle Cap (Sprite),Cap / Lid,2.2,train,EcoSort 301-400,EcoSort 301-400/P361/1.jpg,EcoSort 301-400/P361/2.jpg,EcoSort 301-400/P361/3.jpg,Auto-assigned
+P362,Snack Wrapper (Slanty),Wrapper / Flexible Packaging,2.8,train,EcoSort 301-400,EcoSort 301-400/P362/1.jpg,EcoSort 301-400/P362/2.jpg,EcoSort 301-400/P362/3.jpg,Auto-assigned
+P363,Plastic Straw,Straw / Utensil,1.0,train,EcoSort 301-400,EcoSort 301-400/P363/1.jpg,EcoSort 301-400/P363/2.jpg,EcoSort 301-400/P363/3.jpg,Auto-assigned
+P364,Clear Cup (Crushed),Cup,4.5,train,EcoSort 301-400,EcoSort 301-400/P364/1.jpg,EcoSort 301-400/P364/2.jpg,EcoSort 301-400/P364/3.jpg,Auto-assigned
+P365,Plastic Film Bag,Bag / Film,3.5,train,EcoSort 301-400,EcoSort 301-400/P365/1.jpg,EcoSort 301-400/P365/2.jpg,EcoSort 301-400/P365/3.jpg,Auto-assigned
+P366,Detergent Sachet (Surf Excel),Wrapper / Flexible Packaging,8.5,train,EcoSort 301-400,EcoSort 301-400/P366/1.jpg,EcoSort 301-400/P366/2.jpg,EcoSort 301-400/P366/3.jpg,Auto-assigned
+P367,Disposable Cup,Cup,4.2,train,EcoSort 301-400,EcoSort 301-400/P367/1.jpg,EcoSort 301-400/P367/2.jpg,EcoSort 301-400/P367/3.jpg,Auto-assigned
+P368,Snack Wrapper (Lay's),Wrapper / Flexible Packaging,3.2,test,EcoSort 301-400,EcoSort 301-400/P368/1.jpg,EcoSort 301-400/P368/2.jpg,EcoSort 301-400/P368/3.jpg,Auto-assigned
+P369,Chemical Bottle (Phenyle),Bottle,38.5,test,EcoSort 301-400,EcoSort 301-400/P369/1.jpg,EcoSort 301-400/P369/2.jpg,EcoSort 301-400/P369/3.jpg,Auto-assigned
+P370,Bottle Cap,Cap / Lid,2.2,test,EcoSort 301-400,EcoSort 301-400/P370/1.jpg,EcoSort 301-400/P370/2.jpg,EcoSort 301-400/P370/3.jpg,Auto-assigned
+P371,Biscuit Wrapper (Mayfair),Wrapper / Flexible Packaging,1.6,train,EcoSort 301-400,EcoSort 301-400/P371/1.jpg,EcoSort 301-400/P371/2.jpg,EcoSort 301-400/P371/3.jpg,Auto-assigned
+P372,Bottle Cap,Cap / Lid,2.1,train,EcoSort 301-400,EcoSort 301-400/P372/1.jpg,EcoSort 301-400/P372/2.jpg,EcoSort 301-400/P372/3.jpg,Auto-assigned
+P373,Bottle Cap (Pepsi),Cap / Lid,2.3,train,EcoSort 301-400,EcoSort 301-400/P373/1.jpg,EcoSort 301-400/P373/2.jpg,EcoSort 301-400/P373/3.jpg,Auto-assigned
+P374,Clear Plastic Lid,Cap / Lid,3.4,validation,EcoSort 301-400,EcoSort 301-400/P374/1.jpg,EcoSort 301-400/P374/2.jpg,EcoSort 301-400/P374/3.jpg,Auto-assigned
+P375,Rigid Jar,Container / Tray,22.0,train,EcoSort 301-400,EcoSort 301-400/P375/1.jpg,EcoSort 301-400/P375/2.jpg,EcoSort 301-400/P375/3.jpg,Auto-assigned
+P376,Small Clear Cover,Rigid Part / Fragment,2.5,train,EcoSort 301-400,EcoSort 301-400/P376/1.jpg,EcoSort 301-400/P376/2.jpg,EcoSort 301-400/P376/3.jpg,Auto-assigned
+P377,Crushed Snack Wrapper,Wrapper / Flexible Packaging,2.8,validation,EcoSort 301-400,EcoSort 301-400/P377/1.jpg,EcoSort 301-400/P377/2.jpg,EcoSort 301-400/P377/3.jpg,Auto-assigned
+P378,Crushed Snack Wrapper,Wrapper / Flexible Packaging,2.6,train,EcoSort 301-400,EcoSort 301-400/P378/1.jpg,EcoSort 301-400/P378/2.jpg,EcoSort 301-400/P378/3.jpg,Auto-assigned
+P379,Snack Wrapper (Cheetos),Wrapper / Flexible Packaging,2.5,train,EcoSort 301-400,EcoSort 301-400/P379/1.jpg,EcoSort 301-400/P379/2.jpg,EcoSort 301-400/P379/3.jpg,Auto-assigned
+P380,Snack Wrapper (Cheetos),Wrapper / Flexible Packaging,2.5,train,EcoSort 301-400,EcoSort 301-400/P380/1.jpg,EcoSort 301-400/P380/2.jpg,EcoSort 301-400/P380/3.jpg,Auto-assigned
+P381,Biscuit Wrapper (Chocolatto),Wrapper / Flexible Packaging,1.5,validation,EcoSort 301-400,EcoSort 301-400/P381/1.jpg,EcoSort 301-400/P381/2.jpg,EcoSort 301-400/P381/3.jpg,Auto-assigned
+P382,Plastic Film Bag,Bag / Film,4.0,train,EcoSort 301-400,EcoSort 301-400/P382/1.jpg,EcoSort 301-400/P382/2.jpg,EcoSort 301-400/P382/3.jpg,Auto-assigned
+P383,Crushed Rigid Base,Rigid Part / Fragment,5.0,train,EcoSort 301-400,EcoSort 301-400/P383/1.jpg,EcoSort 301-400/P383/2.jpg,EcoSort 301-400/P383/3.jpg,Auto-assigned
+P384,Wafer Wrapper (Crust),Wrapper / Flexible Packaging,1.8,train,EcoSort 301-400,EcoSort 301-400/P384/1.jpg,EcoSort 301-400/P384/2.jpg,EcoSort 301-400/P384/3.jpg,Auto-assigned
+P385,Candy Wrapper (Reese's),Wrapper / Flexible Packaging,1.2,train,EcoSort 301-400,EcoSort 301-400/P385/1.jpg,EcoSort 301-400/P385/2.jpg,EcoSort 301-400/P385/3.jpg,Auto-assigned
+P386,Plastic Spoon,Straw / Utensil,3.0,train,EcoSort 301-400,EcoSort 301-400/P386/1.jpg,EcoSort 301-400/P386/2.jpg,EcoSort 301-400/P386/3.jpg,Auto-assigned
+P387,Clear Plastic Lid,Cap / Lid,3.2,validation,EcoSort 301-400,EcoSort 301-400/P387/1.jpg,EcoSort 301-400/P387/2.jpg,EcoSort 301-400/P387/3.jpg,Auto-assigned
+P388,Biscuit Wrapper (Cafe),Wrapper / Flexible Packaging,2.0,train,EcoSort 301-400,EcoSort 301-400/P388/1.jpg,EcoSort 301-400/P388/2.jpg,EcoSort 301-400/P388/3.jpg,Auto-assigned
+P389,Plastic Film Bag,Bag / Film,3.5,test,EcoSort 301-400,EcoSort 301-400/P389/1.jpg,EcoSort 301-400/P389/2.jpg,EcoSort 301-400/P389/3.jpg,Auto-assigned
+P390,Snack Wrapper (Lay's Wavy),Wrapper / Flexible Packaging,2.8,train,EcoSort 301-400,EcoSort 301-400/P390/1.jpg,EcoSort 301-400/P390/2.jpg,EcoSort 301-400/P390/3.jpg,Auto-assigned
+P391,Snack Wrapper (Lay's Masala),Wrapper / Flexible Packaging,2.8,train,EcoSort 301-400,EcoSort 301-400/P391/1.jpg,EcoSort 301-400/P391/2.jpg,EcoSort 301-400/P391/3.jpg,Auto-assigned
+P392,Rigid Food Container,Container / Tray,15.0,train,EcoSort 301-400,EcoSort 301-400/P392/1.jpg,EcoSort 301-400/P392/2.jpg,EcoSort 301-400/P392/3.jpg,Auto-assigned
+P393,Plastic Film Bag,Bag / Film,4.5,validation,EcoSort 301-400,EcoSort 301-400/P393/1.jpg,EcoSort 301-400/P393/2.jpg,EcoSort 301-400/P393/3.jpg,Auto-assigned
+P394,Detergent Pouch (Express Power),Wrapper / Flexible Packaging,9.0,train,EcoSort 301-400,EcoSort 301-400/P394/1.jpg,EcoSort 301-400/P394/2.jpg,EcoSort 301-400/P394/3.jpg,Auto-assigned
+P395,Small Clear Packet,Wrapper / Flexible Packaging,1.0,train,EcoSort 301-400,EcoSort 301-400/P395/1.jpg,EcoSort 301-400/P395/2.jpg,EcoSort 301-400/P395/3.jpg,Auto-assigned
+P396,Snack Wrapper (Lay's Yogurt & Herb),Wrapper / Flexible Packaging,2.8,train,EcoSort 301-400,EcoSort 301-400/P396/1.jpg,EcoSort 301-400/P396/2.jpg,EcoSort 301-400/P396/3.jpg,Auto-assigned
+P397,Biscuit Wrapper (Si Hai),Wrapper / Flexible Packaging,1.5,train,EcoSort 301-400,EcoSort 301-400/P397/1.jpg,EcoSort 301-400/P397/2.jpg,EcoSort 301-400/P397/3.jpg,Auto-assigned
+P398,Pasta Wrapper (National),Wrapper / Flexible Packaging,3.5,train,EcoSort 301-400,EcoSort 301-400/P398/1.jpg,EcoSort 301-400/P398/2.jpg,EcoSort 301-400/P398/3.jpg,Auto-assigned
+P399,Snack Wrapper (Peanut),Wrapper / Flexible Packaging,2.5,train,EcoSort 301-400,EcoSort 301-400/P399/1.jpg,EcoSort 301-400/P399/2.jpg,EcoSort 301-400/P399/3.jpg,Auto-assigned
+P400,Clear Cup,Cup,5.0,validation,EcoSort 301-400,EcoSort 301-400/P400/1.jpg,EcoSort 301-400/P400/2.jpg,EcoSort 301-400/P400/3.jpg,Auto-assigned
+P401,Plastic Spoon,Straw / Utensil,20.0,test,EcoSort 401-450,EcoSort 401-450/P401/1.jpg,EcoSort 401-450/P401/2.jpg,EcoSort 401-450/P401/3.jpg,Manually verified
+P402,Plastic Bottle,Bottle,22.0,train,EcoSort 401-450,EcoSort 401-450/P402/1.jpg,EcoSort 401-450/P402/2.jpg,EcoSort 401-450/P402/3.jpg,Manually verified
+P403,Heavy Bottle Cap,Cap / Lid,2.5,train,EcoSort 401-450,EcoSort 401-450/P403/1.jpg,EcoSort 401-450/P403/2.jpg,EcoSort 401-450/P403/3.jpg,Auto-assigned
+P404,Flexible wrapper (user-verified),Wrapper / Flexible Packaging,2.5,validation,EcoSort 401-450,EcoSort 401-450/P404/1.jpg,EcoSort 401-450/P404/2.jpg,EcoSort 401-450/P404/3.jpg,Auto-assigned
+P405,Bottle (user-verified),Bottle,3.0,train,EcoSort 401-450,EcoSort 401-450/P405/1.jpg,EcoSort 401-450/P405/2.jpg,EcoSort 401-450/P405/3.jpg,Auto-assigned
+P406,Flexible Plastic Film,Bag / Film,3.5,train,EcoSort 401-450,EcoSort 401-450/P406/1.jpg,EcoSort 401-450/P406/2.jpg,EcoSort 401-450/P406/3.jpg,Auto-assigned
+P407,Stained Plastic Fragment,Rigid Part / Fragment,5.0,train,EcoSort 401-450,EcoSort 401-450/P407/1.jpg,EcoSort 401-450/P407/2.jpg,EcoSort 401-450/P407/3.jpg,Auto-assigned
+P408,Rigid PS Cover,Rigid Part / Fragment,4.0,train,EcoSort 401-450,EcoSort 401-450/P408/1.jpg,EcoSort 401-450/P408/2.jpg,EcoSort 401-450/P408/3.jpg,Auto-assigned
+P409,Rigid PS Lid,Cap / Lid,4.0,train,EcoSort 401-450,EcoSort 401-450/P409/1.jpg,EcoSort 401-450/P409/2.jpg,EcoSort 401-450/P409/3.jpg,Auto-assigned
+P410,Rigid PS Fragment,Rigid Part / Fragment,3.5,train,EcoSort 401-450,EcoSort 401-450/P410/1.jpg,EcoSort 401-450/P410/2.jpg,EcoSort 401-450/P410/3.jpg,Auto-assigned
+P411,Rigid Plastic Protective Cover/Tray,Container / Tray,2.5,train,EcoSort 401-450,EcoSort 401-450/P411/1.jpg,EcoSort 401-450/P411/2.jpg,EcoSort 401-450/P411/3.jpg,Manually verified
+P412,Small HDPE Cap,Cap / Lid,1.0,train,EcoSort 401-450,EcoSort 401-450/P412/1.jpg,EcoSort 401-450/P412/2.jpg,EcoSort 401-450/P412/3.jpg,Auto-assigned
+P413,Bottle Cap,Cap / Lid,22.0,train,EcoSort 401-450,EcoSort 401-450/P413/1.jpg,EcoSort 401-450/P413/2.jpg,EcoSort 401-450/P413/3.jpg,Manually verified
+P414,HDPE Cap,Cap / Lid,2.5,train,EcoSort 401-450,EcoSort 401-450/P414/1.jpg,EcoSort 401-450/P414/2.jpg,EcoSort 401-450/P414/3.jpg,Auto-assigned
+P415,PP Food Container Base,Rigid Part / Fragment,6.0,train,EcoSort 401-450,EcoSort 401-450/P415/1.jpg,EcoSort 401-450/P415/2.jpg,EcoSort 401-450/P415/3.jpg,Auto-assigned
+P416,Lay's Snack Wrapper,Wrapper / Flexible Packaging,9.0,train,EcoSort 401-450,EcoSort 401-450/P416/1.jpg,EcoSort 401-450/P416/2.jpg,EcoSort 401-450/P416/3.jpg,Manually verified
+P417,Multilayer Wrapper,Wrapper / Flexible Packaging,3.0,train,EcoSort 401-450,EcoSort 401-450/P417/1.jpg,EcoSort 401-450/P417/2.jpg,EcoSort 401-450/P417/3.jpg,Auto-assigned
+P418,Multilayer Wrapper,Wrapper / Flexible Packaging,3.5,test,EcoSort 401-450,EcoSort 401-450/P418/1.jpg,EcoSort 401-450/P418/2.jpg,EcoSort 401-450/P418/3.jpg,Auto-assigned
+P419,PET Cup Fragment,Rigid Part / Fragment,2.0,validation,EcoSort 401-450,EcoSort 401-450/P419/1.jpg,EcoSort 401-450/P419/2.jpg,EcoSort 401-450/P419/3.jpg,Auto-assigned
+P420,Rigid PP Tray,Container / Tray,11.0,train,EcoSort 401-450,EcoSort 401-450/P420/1.jpg,EcoSort 401-450/P420/2.jpg,EcoSort 401-450/P420/3.jpg,Auto-assigned
+P421,Composite Bottle Segment,Rigid Part / Fragment,25.0,validation,EcoSort 401-450,EcoSort 401-450/P421/1.jpg,EcoSort 401-450/P421/2.jpg,EcoSort 401-450/P421/3.jpg,Auto-assigned
+P422,Plastic Water Bottle,Bottle,5.0,train,EcoSort 401-450,EcoSort 401-450/P422/1.jpg,EcoSort 401-450/P422/2.jpg,EcoSort 401-450/P422/3.jpg,Manually verified
+P423,PS Tray Segment,Rigid Part / Fragment,4.5,test,EcoSort 401-450,EcoSort 401-450/P423/1.jpg,EcoSort 401-450/P423/2.jpg,EcoSort 401-450/P423/3.jpg,Auto-assigned
+P424,Plastic Soft Drink Bottle (Mountain Dew),Bottle,22.0,train,EcoSort 401-450,EcoSort 401-450/P424/1.jpg,EcoSort 401-450/P424/2.jpg,EcoSort 401-450/P424/3.jpg,Manually verified
+P425,HDPE Cap,Cap / Lid,2.5,train,EcoSort 401-450,EcoSort 401-450/P425/1.jpg,EcoSort 401-450/P425/2.jpg,EcoSort 401-450/P425/3.jpg,Auto-assigned
+P426,Multilayer Wrapper,Wrapper / Flexible Packaging,2.5,train,EcoSort 401-450,EcoSort 401-450/P426/1.jpg,EcoSort 401-450/P426/2.jpg,EcoSort 401-450/P426/3.jpg,Auto-assigned
+P427,Plastic Flexible Packet,Wrapper / Flexible Packaging,22.0,train,EcoSort 401-450,EcoSort 401-450/P427/1.jpg,EcoSort 401-450/P427/2.jpg,EcoSort 401-450/P427/3.jpg,Manually verified
+P428,HDPE Cap,Cap / Lid,2.5,train,EcoSort 401-450,EcoSort 401-450/P428/1.jpg,EcoSort 401-450/P428/2.jpg,EcoSort 401-450/P428/3.jpg,Auto-assigned
+P429,PET Fragment,Rigid Part / Fragment,5.0,train,EcoSort 401-450,EcoSort 401-450/P429/1.jpg,EcoSort 401-450/P429/2.jpg,EcoSort 401-450/P429/3.jpg,Auto-assigned
+P430,Multilayer Wrapper,Wrapper / Flexible Packaging,3.0,train,EcoSort 401-450,EcoSort 401-450/P430/1.jpg,EcoSort 401-450/P430/2.jpg,EcoSort 401-450/P430/3.jpg,Auto-assigned
+P431,PP Container Base,Rigid Part / Fragment,15.0,validation,EcoSort 401-450,EcoSort 401-450/P431/1.jpg,EcoSort 401-450/P431/2.jpg,EcoSort 401-450/P431/3.jpg,Auto-assigned
+P432,PP Container Lid,Cap / Lid,8.0,train,EcoSort 401-450,EcoSort 401-450/P432/1.jpg,EcoSort 401-450/P432/2.jpg,EcoSort 401-450/P432/3.jpg,Auto-assigned
+P433,PET Cup,Cup,12.0,train,EcoSort 401-450,EcoSort 401-450/P433/1.jpg,EcoSort 401-450/P433/2.jpg,EcoSort 401-450/P433/3.jpg,Auto-assigned
+P434,HDPE Bottle Base,Rigid Part / Fragment,5.0,train,EcoSort 401-450,EcoSort 401-450/P434/1.jpg,EcoSort 401-450/P434/2.jpg,EcoSort 401-450/P434/3.jpg,Auto-assigned
+P435,HDPE Bottle Cap,Cap / Lid,2.5,train,EcoSort 401-450,EcoSort 401-450/P435/1.jpg,EcoSort 401-450/P435/2.jpg,EcoSort 401-450/P435/3.jpg,Auto-assigned
+P436,HDPE Bottle Cap,Cap / Lid,2.5,train,EcoSort 401-450,EcoSort 401-450/P436/1.jpg,EcoSort 401-450/P436/2.jpg,EcoSort 401-450/P436/3.jpg,Auto-assigned
+P437,PP Tray Fragment,Rigid Part / Fragment,4.0,train,EcoSort 401-450,EcoSort 401-450/P437/1.jpg,EcoSort 401-450/P437/2.jpg,EcoSort 401-450/P437/3.jpg,Auto-assigned
+P438,Multilayer Wrapper,Wrapper / Flexible Packaging,3.0,test,EcoSort 401-450,EcoSort 401-450/P438/1.jpg,EcoSort 401-450/P438/2.jpg,EcoSort 401-450/P438/3.jpg,Auto-assigned
+P439,Multilayer Wrapper,Wrapper / Flexible Packaging,4.0,train,EcoSort 401-450,EcoSort 401-450/P439/1.jpg,EcoSort 401-450/P439/2.jpg,EcoSort 401-450/P439/3.jpg,Auto-assigned
+P440,LDPE Film Bag,Bag / Film,5.0,train,EcoSort 401-450,EcoSort 401-450/P440/1.jpg,EcoSort 401-450/P440/2.jpg,EcoSort 401-450/P440/3.jpg,Auto-assigned
+P441,PET Cup Fragment,Rigid Part / Fragment,4.0,validation,EcoSort 401-450,EcoSort 401-450/P441/1.jpg,EcoSort 401-450/P441/2.jpg,EcoSort 401-450/P441/3.jpg,Auto-assigned
+P442,Plastic Marker Body,Rigid Part / Fragment,5.0,validation,EcoSort 401-450,EcoSort 401-450/P442/1.jpg,EcoSort 401-450/P442/2.jpg,EcoSort 401-450/P442/3.jpg,Manually verified
+P443,Multilayer Wrapper,Wrapper / Flexible Packaging,4.0,test,EcoSort 401-450,EcoSort 401-450/P443/1.jpg,EcoSort 401-450/P443/2.jpg,EcoSort 401-450/P443/3.jpg,Auto-assigned
+P444,Plastic Container,Container / Tray,15.0,train,EcoSort 401-450,EcoSort 401-450/P444/1.jpg,EcoSort 401-450/P444/2.jpg,EcoSort 401-450/P444/3.jpg,Manually verified
+P445,HDPE Chemical Bottle,Bottle,25.0,train,EcoSort 401-450,EcoSort 401-450/P445/1.jpg,EcoSort 401-450/P445/2.jpg,EcoSort 401-450/P445/3.jpg,Auto-assigned
+P446,Composite PP Article,Rigid Part / Fragment,6.0,train,EcoSort 401-450,EcoSort 401-450/P446/1.jpg,EcoSort 401-450/P446/2.jpg,EcoSort 401-450/P446/3.jpg,Auto-assigned
+P447,PVC Pipe Fragment,Rigid Part / Fragment,10.0,train,EcoSort 401-450,EcoSort 401-450/P447/1.jpg,EcoSort 401-450/P447/2.jpg,EcoSort 401-450/P447/3.jpg,Auto-assigned
+P448,HDPE Bottle Cap,Cap / Lid,2.5,train,EcoSort 401-450,EcoSort 401-450/P448/1.jpg,EcoSort 401-450/P448/2.jpg,EcoSort 401-450/P448/3.jpg,Auto-assigned
+P449,Plastic Milk Container,Container / Tray,30.0,train,EcoSort 401-450,EcoSort 401-450/P449/1.jpg,EcoSort 401-450/P449/2.jpg,EcoSort 401-450/P449/3.jpg,Manually verified
+P450,Plastic Soft Drink Bottle,Bottle,22.0,train,EcoSort 401-450,EcoSort 401-450/P450/1.jpg,EcoSort 401-450/P450/2.jpg,EcoSort 401-450/P450/3.jpg,Manually verified

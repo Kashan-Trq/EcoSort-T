@@ -1,0 +1,2 @@
+a04d3921affc21fad9fb1aabcfc774808b536f13bee433faaa0043abfd050e71  app/artifacts/ecosort_resin_classifier.keras
+bc957559dfbda846fefaff54c2ab88d5d3b056a35373661abf8b58641d035c0c  models/experimental/item_form_mobilenetv2_baseline/model.keras

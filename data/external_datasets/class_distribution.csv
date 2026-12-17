@@ -1,0 +1,12 @@
+source,label,image_count
+Roboflow Plastic Sorting Algorithm v1,HDPE,1240
+Roboflow Plastic Sorting Algorithm v1,LDPE,829
+Roboflow Plastic Sorting Algorithm v1,PET,922
+Roboflow Plastic Sorting Algorithm v1,PP,987
+Roboflow Plastic Sorting Algorithm v1,PS,120
+Roboflow Recy Clear Plastic Waste Type v1,HDPE,168
+Roboflow Recy Clear Plastic Waste Type v1,LDPE,127
+Roboflow Recy Clear Plastic Waste Type v1,PET,146
+Roboflow Recy Clear Plastic Waste Type v1,PP,141
+Roboflow Recy Clear Plastic Waste Type v1,PS,116
+Roboflow Recy Clear Plastic Waste Type v1,PVC,86

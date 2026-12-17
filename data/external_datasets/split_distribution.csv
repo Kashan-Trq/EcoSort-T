@@ -1,0 +1,6 @@
+source,split,image_count
+Roboflow Plastic Sorting Algorithm v1,train,3978
+Roboflow Plastic Sorting Algorithm v1,validation,120
+Roboflow Recy Clear Plastic Waste Type v1,test,30
+Roboflow Recy Clear Plastic Waste Type v1,train,724
+Roboflow Recy Clear Plastic Waste Type v1,validation,30

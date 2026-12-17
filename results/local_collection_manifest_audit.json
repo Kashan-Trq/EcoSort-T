@@ -1,0 +1,24 @@
+{
+  "manifest_path": "data/local_collection/sample_manifest.csv",
+  "records": 450,
+  "unique_sample_ids": 450,
+  "duplicate_sample_ids": [],
+  "image_references_present": 1350,
+  "category_counts": {
+    "Bag / Film": 61,
+    "Bottle": 29,
+    "Cap / Lid": 62,
+    "Container / Tray": 18,
+    "Cup": 41,
+    "Rigid Part / Fragment": 45,
+    "Straw / Utensil": 24,
+    "Wrapper / Flexible Packaging": 170
+  },
+  "split_counts": {
+    "test": 67,
+    "train": 315,
+    "validation": 68
+  },
+  "photo_files_present_in_repository": false,
+  "scope_note": "This script audits manifest structure only. It does not open or verify the photographs referenced by the manifest."
+}

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use EcoSort, please cite the repository and the third-party datasets listed in data/external_datasets/dataset_sources.csv."
+title: "EcoSort: Low-Cost RGB-Based Deep Learning for Visual Screening of Plastic Resin Categories"
+version: 0.1.0
+date-released: 2026-12-17
+url: "https://github.com/Kashan-Trq/EcoSort-T"
+authors:
+  - name: "Kashan-Trq"
