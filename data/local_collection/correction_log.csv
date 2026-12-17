@@ -1,0 +1,5 @@
+sample_id,original_item_type,corrected_item_type,original_category,corrected_category,correction_basis,correction_date,correction_note
+P015,PVC Pipe Segment,1 L Coca-Cola bottle (no label),Rigid Part / Fragment,Bottle,User-confirmed physical review,2026-12-14,Confirmed as a 1 L Coca-Cola bottle without a label; retained as a distinct physical sample from P293.
+P293,Clear Cup (Crushed),1.5 L Coca-Cola bottle (no label),Cup,Bottle,User-confirmed physical review,2026-12-14,Confirmed as a 1.5 L Coca-Cola bottle without a label; retained as a distinct physical sample from P015.
+P404,Heavy Bottle Cap,Flexible wrapper (user-verified),Cap / Lid,Wrapper / Flexible Packaging,User cross-verified correction,2026-12-08,Corrected from Heavy Bottle Cap to a flexible wrapper. The previously flagged identical image was reviewed and was not counted as an additional sample.
+P405,Multilayer Snack Wrapper,Bottle (user-verified),Wrapper / Flexible Packaging,Bottle,User cross-verified correction,2026-12-08,Corrected from Multilayer Snack Wrapper to a bottle. The previously flagged identical image was reviewed and was not counted as an additional sample.

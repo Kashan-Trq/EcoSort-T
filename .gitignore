@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets and large generated outputs
+data/local_collection/images/
+data/raw/
+experiments/outputs/
+*.tmp
+*.log
+
+# Model training checkpoints (the active app model is explicitly tracked)
+*.ckpt
+*.h5
